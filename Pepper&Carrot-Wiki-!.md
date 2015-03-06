@@ -3,7 +3,7 @@ Welcome to the peppercarrot wiki!
 
 Offical website of the webcomic : [http://www.peppercarrot.com](http://www.peppercarrot.com)
 
-This wiki in the purpose to build together a better entertainment around Pepper&Carrot, better character-design and better future episodes. Wikis are collaborative by design. By default, every Github user can propose a change, or write.
+This wiki exist in the purpose to build together a better entertainment around Pepper&Carrot, better character-design and better future episodes. Wikis are collaborative by design. By default, every Github user can propose a change, or write.
 
 
 ##Note: 
