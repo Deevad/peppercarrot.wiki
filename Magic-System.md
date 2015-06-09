@@ -32,13 +32,13 @@ Witches, sorcerers, magicians :
 Each practitioner on Hereva has a primary magic, and a secondary magic. They can be different, opposite, or even the same. The **primary** magic isn't chosen by the practitioner, it's part of his or her nature and they have an innate talent for it. The **secondary** magic is learned, and defines a personal direction and career.
 
 
-**Pepper :**  Chaosah (primary), Hippiah (secondary) => a big jump across the triangle, and a living magic paradox between chaos and nature.
+**Pepper:**  Chaosah (primary), Hippiah (secondary) => a big jump across the triangle, and a living magic paradox between chaos and nature.
 
-**Saffron :**  Kielbasah (primary), Hippiah (secondary) => alchemy of metals and transformations.
+**Saffron:**  Kielbasah (primary), Hippiah (secondary) => alchemy of metals and transformations.
 
-**Coriander :** Zombiah (primary), Kielbasa (secondary) => machines, giving life to objects.
+**Coriander:** Zombiah (primary), Kielbasa (secondary) => machines, giving life to objects.
 
-**Shichimi :** Ah (primary), Hippiah (secondary) => growing, elevation of spirit, harmony. 
+**Shichimi:** Ah (primary), Hippiah (secondary) => growing, elevation of spirit, harmony. 
 
 
 Unit :
