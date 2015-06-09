@@ -1,5 +1,5 @@
 ![Chaos&Evolutions](http://www.peppercarrot.com/data/images/artworks/2015-06-09_pepper-and-carrot_magic-system_final_hi.jpg)
-The "Chaos&Evolutions" impossible triangle
+The "Chaos&Evolutions" impossible triangle [full resolution here](http://www.peppercarrot.com/data/images/artworks/2015-06-09_pepper-and-carrot_magic-system_final_hi.jpg)
 
 In Hereva ( the world of Pepper&Carrot ) , the magic system is not a classic witchcraft's pentacle. It would be too banal, and Hereva hates banality.
 Hereva's magic-system , or "Chaos&Evolutions" contains six main magic. From bottom to top :
