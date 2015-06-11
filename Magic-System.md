@@ -11,10 +11,10 @@ The magics :
 Chaosah is at the bottom of the impossible triangle, and it's the primitive mother of every other magic. It's the house of time, gravity, nuclear effects and also underground divine forces. Chaosah practitioners can affect all other magics, but this area constantly changes and is very undocumented. Chaosah has no official schools.  
 
 #### Kielbasah :
-Kielbasah is at the middle-right of the triangle, and it's a major school. It's the house of cooking, baking, grilling, boiling, frying, steaming, toasting but also the house of alchemy and rare metals. It's the most successful school on Hereva because it's a very well documented magic, and very convenient for daily-life, war, industry.  
+Kielbasah (ex.Magmah) is at the middle-right of the triangle, and it's a major school. It's the house of cooking, baking, grilling, boiling, frying, steaming, toasting but also the house of alchemy and rare metals. It's the most successful school on Hereva because it's a very well documented magic, and very convenient for daily-life, war, industry.  
 
 #### Wharrgarblah :
-Wharrgarblah is at the middle-left of the triangle, and it's also a major school. It's the house of abyss, water, wind and clouds. The school is not popular at all on Hereva and very poorly documented, probably because the school is in the depths of the oceans, and you need to learn how to breathe water to attend the courses.
+Wharrgarblah (ex.Aquah) is at the middle-left of the triangle, and it's also a major school. It's the house of abyss, water, wind and clouds. The school is not popular at all on Hereva and very poorly documented, probably because the school is in the depths of the oceans, and you need to learn how to breathe water to attend the courses.
 
 #### Zombiah :
 Zombiah is at the top-right of the triangle, and it's one of the three sub-schools of 'Evolution'. It's the house of darkness, death, zombies, cemeteries, swamps but also of recycling and transformation. It's a popular school on Hereva due to centuries of economic crisis. It's well documented. Zombiah has no relation to the after-life, but manages, with success, to give life to dead objects, machines or creatures. 
@@ -54,3 +54,9 @@ Any spells, potions, or summoning will cost a lot to the practicer in Rea units.
  
 A complex potion or spell can take hours to prepare, days or even months with a lot of focus and care. Daily practice can reinforce and shorten the duration of preparation of Spells and potions. 
 (e.g.: any beginner practitioner can easily cast a spell for the illusion of a small fire, but they'll need hours to create a real camp fire).
+
+
+Wars between Magmah and Aquah:
+------------------------------
+
+A famous war opposed the Kielbasah and the Wharrgarblah school. At this time, the two schools were named respectively Magmah and Aquah. It was accepted that the winner of the war would choose a name for the looser. Centuries of intense war followed, and many died. The high council of Ah decided they both lost, and renamed them.
