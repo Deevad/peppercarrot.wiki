@@ -1,7 +1,9 @@
 This document describes fictive words used to depict time on the fantasy webcomic Pepper&Carrot.
 
 ## Hours :
-Days are made of 24 hours, and used in a 12 hour clock format with 'PM' or 'AM' as suffix.
+Days are made of 24 Moons in Hereva, similar to our 24 hours. 12 hour clock format with 'PM' or 'AM' uses PinkMoon and AirMoon. 24 hour clock format uses Moons. 
+
+_(eg. 3PM = 3 PinkMoon = 15 Moons, same for 2AM = 2 AirMoon = 2 Moons)_
 
 #### PinkMoon:
 Similar to PM (post meridiem, "after midday")
