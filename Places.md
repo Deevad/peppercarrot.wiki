@@ -5,6 +5,7 @@
 * [en] "Squirrel's End"
 * [fr] "Bout-un-Cureuil"
 * [nl] "Eikhoornwoud"
+* [sv] "Ekorrboda"
 
 ---
 
