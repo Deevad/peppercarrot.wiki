@@ -4,6 +4,7 @@
 ### Translations:
 * [en] Squirrel's End
 * [fr] Bout-un-Cureuil
+* [hu] Mókuslak
 * [it] Scoiattopoli
 * [nl] Eikhoornwoud
 * [sv] Ekorrboda
