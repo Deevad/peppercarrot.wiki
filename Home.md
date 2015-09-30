@@ -1,7 +1,7 @@
 ![Pepper&Carrot wiki cover](http://www.peppercarrot.com/data/images/artworks/2015-02-05_Pepper-and-Carrot_cover-artwork.jpg)
 Welcome to the Pepper&Carrot wiki!
 
-Offical website of the webcomic : [http://www.peppercarrot.com](http://www.peppercarrot.com)
+Official website of the webcomic : [http://www.peppercarrot.com](http://www.peppercarrot.com)
 
 This wiki exists with the purpose to build, together, richer entertainment around Pepper&Carrot, better character-design and better future episodes. Wikis are collaborative by design. By default, every GitHub user can propose a change, or write.
 
