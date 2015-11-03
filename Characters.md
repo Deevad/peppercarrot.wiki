@@ -1,5 +1,7 @@
 # Pepper
 
+![Pepper](http://www.peppercarrot.com/extras/wiki/chara_pepper.jpg)
+
 * **Age**: 14
 * **Magic**: Chaosah
 * **Place**: Her house, in the forest of Squirrel's End ( a little farmer's village ).
@@ -21,10 +23,12 @@
 
 # Saffron
 
+![Saffron](http://www.peppercarrot.com/extras/wiki/chara_saffron.jpg)
+
 * **Age**: 14
-* **Magic**: **Kielbasah**
+* **Magic**: Kielbasah
 * **Place**: Komona, the magic floating tree city, a place of market and rich poeples.
-* **Pet**: **Truffel**, a white angora cat.
+* **Pet**: Truffel, a white angora cat.
 * **Hobby**: working to be more rich and famous
 * **Theme**: urban, metal, gems, forge, glass, mirrors, shining, rocks, caves.
 * **Family**: Abandonned, educated in the Komona orphan**Age**.
@@ -35,10 +39,12 @@
 
 # Shichimi
 
+![Schichimi](http://www.peppercarrot.com/extras/wiki/chara_shichimi.jpg)
+
 * **Age**: 14
-* **Magic**: **Ah**
+* **Magic**: Ah
 * **Place**: Land of the Setting Moon, nomadic lifestyle in this territory.
-* **Pet**: **Yuzu**, a young two tailed magical fox (kitsune).
+* **Pet**: Yuzu, a young two tailed magical fox (kitsune).
 * **Hobby**: observing life around, being aware on her role within life.
 * **Theme**: other worlds, mystic, ghost, life, regeneration, grow, energy.
 * **Motivations**: To have a soft life and die in peace.
@@ -47,6 +53,8 @@
 
 
 # Coriander
+
+![Coriander](http://www.peppercarrot.com/extras/wiki/chara_coriander.jpg)
 
 * **Age**: 14
 * **Magic**: Zombiah
