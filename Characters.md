@@ -1,5 +1,7 @@
 # Pepper
 
+![Pepper](http://www.peppercarrot.com/extras/wiki/chara_pepper.jpg)
+
 * **Age**: 14
 * **Human**, Female
 * **Magic**: Chaosah
@@ -22,6 +24,8 @@
 
 # Saffron
 
+![Saffron](http://www.peppercarrot.com/extras/wiki/chara_saffron.jpg)
+
 * **Age**: 14
 * **Human**, Female
 * **Magic**: **Kielbasah**
@@ -37,6 +41,8 @@
 
 # Shichimi
 
+![Schichimi](http://www.peppercarrot.com/extras/wiki/chara_shichimi.jpg)
+
 * **Age**: 14
 * **Human**, Female
 * **Magic**: **Ah**
@@ -50,6 +56,8 @@
 
 
 # Coriander
+
+![Coriander](http://www.peppercarrot.com/extras/wiki/chara_coriander.jpg)
 
 * **Age**: 14
 * **Human**, Female
