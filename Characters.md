@@ -1,9 +1,6 @@
 # Pepper
 
-![Pepper](http://www.peppercarrot.com/extras/wiki/chara_pepper.jpg)
-
 * **Age**: 14
-* **Human**, Female
 * **Magic**: Chaosah
 * **Place**: Her house, in the forest of Squirrel's End ( a little farmer's village ).
 * **Pet**: Carrot, a male ginger cat curious and always looking for fun and entertainement.
@@ -24,10 +21,7 @@
 
 # Saffron
 
-![Saffron](http://www.peppercarrot.com/extras/wiki/chara_saffron.jpg)
-
 * **Age**: 14
-* **Human**, Female
 * **Magic**: **Kielbasah**
 * **Place**: Komona, the magic floating tree city, a place of market and rich poeples.
 * **Pet**: **Truffel**, a white angora cat.
@@ -41,10 +35,7 @@
 
 # Shichimi
 
-![Schichimi](http://www.peppercarrot.com/extras/wiki/chara_shichimi.jpg)
-
 * **Age**: 14
-* **Human**, Female
 * **Magic**: **Ah**
 * **Place**: Land of the Setting Moon, nomadic lifestyle in this territory.
 * **Pet**: **Yuzu**, a young two tailed magical fox (kitsune).
@@ -57,10 +48,7 @@
 
 # Coriander
 
-![Coriander](http://www.peppercarrot.com/extras/wiki/chara_coriander.jpg)
-
 * **Age**: 14
-* **Human**, Female
 * **Magic**: Zombiah
 * **Place**: Qualicity, an industrial city from the Technologist Union.
 * **Pet**: Mango, a black cockerel. He secretly wants to rule the world.
@@ -76,7 +64,6 @@
 
 * **Age**: infinite
 * **Magic**: **Chaosah**
-* **fairies**, Four female
 * **Place**: Magic fairy grot, forest of Squirrel's End.
 * **Hobby**: Appearing around and granting wish to strangers.
 * **Episode**: ep05
@@ -85,7 +72,6 @@
 # Thym
 
 * **Age**: 116
-* **Human**, Female
 * **Magic**: **Chaosah**
 * **Description**: the small and wise leader of the Chaosah witches.
 * **Episode**: ep11
@@ -95,7 +81,6 @@
 # Cayenne
 
 * **Age**: 56
-* **Human**, Female
 * **Magic**: **Chaosah**
 * **Description**: a psychorigid tall and thin witch of Chaosah.
 * **Episode**: ep11, ep12
@@ -105,7 +90,6 @@
 # Cumin
 
 * **Age**: 62
-* **Human**, Female
 * **Magic**: **Chaosah**
 * **Description**: a bon-vivant witch of Chaosah.
 * **Episode**: ep11
@@ -115,7 +99,6 @@
 # Mayor of Komona
 
 * **Age**: 48
-* **Human**, Male
 * **Episode**: ep06
 * **Description**: Organize and speak in the potion challenge.
 
@@ -123,6 +106,5 @@
 # Prince Acren
 
 * **Age**: 14
-* **Human**, Male
 * **Episode**: ep11 ( not him, but his appearance )
 * **Description**: Orphan prince after the death of the king and queen (ep11).
