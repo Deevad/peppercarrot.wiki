@@ -1,20 +1,21 @@
 ![Header cover image of Pepper&Carrot wiki](http://www.peppercarrot.com/extras/wiki/Peppercarrot-header_wiki.jpg)
-Welcome to the Pepper&Carrot wiki!
 
-Official website of the webcomic : [http://www.peppercarrot.com](http://www.peppercarrot.com)
+Welcome,
 
-This wiki exists with the purpose to build, together, richer entertainment around Pepper&Carrot, better character-design and better future episodes. Wikis are collaborative by design. By default, every GitHub user can propose a change, or write.
+This wiki contains information to learn about **Hereva**, the open-world of Pepper&Carrot. It exists to help the Pepper&Carrot community to create [derivativions](http://www.peppercarrot.com/categorie4/derivations), such as: video-games, fan-fiction, etc...
 
+## Rules
 
-##Note: 
+**Edit**: Everyone can edit and correct the pages. An easy edit button is on the right sidebar.
 
-If you prefer to edit ```*.md``` files locally, you can clone the wiki this way :
+**Update**: The pages published here are manually sync. Your edit won't appear online immediately.
 
-```git clone https://github.com/Deevad/peppercarrot.wiki.git```
+**Content**: Only themes appearing on the webcomic are written on the Wiki.
+
+**Creative input**: You can extend the universe of Hereva [by sending me](mailto:info@davidrevoy.com) your work on a [derivativion](http://www.peppercarrot.com/categorie4/derivations) or a [fan-fiction](http://www.peppercarrot.com/en/categorie9/fan-fiction) (developping your own characters, places, creatures.). Interesting ideas will be reinjected back in the Wiki.
 
 ## License
 
-Ressources added in this project/wiki must be compatible with the CC-By license ( sounds, videos, images, copy-paste, names, etc ).
-
+Authors of all editions or contributions to this project accept to release their work under the license: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). All ressources here (images/sounds/videos) are under the same license.
 
 ![CC-By license image](https://i.creativecommons.org/l/by/3.0/88x31.png)
