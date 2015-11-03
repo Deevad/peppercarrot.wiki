@@ -2,7 +2,7 @@
 
 Welcome,
 
-This wiki contains information to learn about **Hereva**, the open-world of Pepper&Carrot. It exists to help the Pepper&Carrot community to create [derivativions](http://www.peppercarrot.com/categorie4/derivations), such as: video-games, fan-fiction, etc...
+This wiki contains information to learn about **Hereva**, the open-world of Pepper&Carrot and exists to help the Pepper&Carrot community to create [derivativions](http://www.peppercarrot.com/categorie4/derivations), such as: comics, movies, video-games, fan-fiction, etc...
 
 ## Rules
 
@@ -10,9 +10,9 @@ This wiki contains information to learn about **Hereva**, the open-world of Pepp
 
 **Update**: The pages published here are manually sync. Your edit won't appear online immediately.
 
-**Content**: Only themes appearing on the webcomic are written on the Wiki.
+**Content**: Only themes about Pepper&Carrot can be written on the Wiki. Other content will be deleted.
 
-**Creative input**: You can extend the universe of Hereva [by sending me](mailto:info@davidrevoy.com) your work on a [derivativion](http://www.peppercarrot.com/categorie4/derivations) or a [fan-fiction](http://www.peppercarrot.com/en/categorie9/fan-fiction) (developping your own characters, places, creatures.). Interesting ideas will be reinjected back in the Wiki.
+**Creative input**: You can extend the universe of Hereva by [sending me](mailto:info@davidrevoy.com) your work as a [derivativion](http://www.peppercarrot.com/categorie4/derivations) or a [fan-fiction](http://www.peppercarrot.com/en/categorie9/fan-fiction) (developping your own characters, places, creatures.). Interesting ideas will be reinjected back in the Wiki.
 
 ## License
 
