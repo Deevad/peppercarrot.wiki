@@ -1,4 +1,4 @@
-![Pepper&Carrot wiki cover](http://www.peppercarrot.com/data/images/artworks/2015-02-05_Pepper-and-Carrot_cover-artwork.jpg)
+![Header cover image of Pepper&Carrot wiki](http://www.peppercarrot.com/extras/wiki/Peppercarrot-header_wiki.jpg)
 Welcome to the Pepper&Carrot wiki!
 
 Official website of the webcomic : [http://www.peppercarrot.com](http://www.peppercarrot.com)
