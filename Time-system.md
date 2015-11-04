@@ -9,7 +9,7 @@ Similar to AM (from the Latin ante meridiem, meaning "before midday")
 
 
 # Days:
-The weeks in Hereva have six days. Each days has a name in relation with one of the six magic of Hereva.
+The weeks in Hereva have six days. Each days has a name in relation with one of the six magic of Hereva. They also were designed to follow by alphabetic order ( A, B, C, D, E, F ).
 
 * **Azarday**: Coming from the french word 'Hazard' wrote in phonetic 'Azar'. It's the day of 'Chaosah'. In Hereva culture, it's similar Sunday. A free day of work. Events, Challenge often happen on Azarday._(ref: episode 3, Potion challenge on Azarday)_ , _Character in relation : Pepper_
 
