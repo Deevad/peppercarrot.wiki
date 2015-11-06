@@ -8,7 +8,9 @@ villagers. It is part of the lands of King Acren. The villagers primarily work i
 _Translations: [en] Squirrel's End, [fr] Bout-un-Cureuil, [hu] Mókuslak, [it] Scoiattopoli, [nl] Eikhoornwoud, [sv] Ekorrboda._
 
 # Pepper's House
-Pepper and her cat Carrot live in a house overlooking the forest near the village of "Squirrel's End". Outside of the house is a mailbox with the number "33" on it, and a sign "WARNING - WITCH PROPERTY". It is unclear whether Pepper's house is magically entwined with a tree or if the tree grew around her house.
+Pepper and her cat Carrot live in a house overlooking the forest near the village of "Squirrel's End".  The house is a strange combination, fusing one of the trees of the forest with conventional building materials. It is unclear whether Pepper's house is magically entwined with a tree or if the tree grew around her house. Perhaps both, as the tree continues to grow into the house. Outside of the house is a mailbox with the number "33" on it, and a sign: "WARNING - WITCH PROPERTY". It's doubtful anyone has ever read, or would ever heed this sign as Pepper set countless traps in the forest surrounding her house. The traps are effective, and have kept the dangers of the forest and the idly curious from disturbing Pepper and her work. Sometimes she remembers to release those caught in her traps, but even invited guests have a tendency to fall victim when Pepper forgets to deactivate the traps.
+
+Flora and fauna around Pepper's house tend to exhibit strange behaviors. At one point the ants near her house were able to understand the whole of mathematics as the result of a potion tossed from Pepper's house. Whether they were able to do anything with that knowledge is unclear. 
 
 # Komona
 
