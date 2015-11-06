@@ -25,14 +25,17 @@ Ah is at the top-left of the triangle, and it's the last sub-school of 'Evolutio
 
 # Unit
 
-Hereva, within the cosmos, was totally born out of Chaos and is totally made of magic trying to constantly undergo an Evolution. Therefore, it's not hard to find resources to manipulate magic in Hereva, and for any practitioner, the quantity of magic is unlimited.
 
-The unit of magic on Hereva is not Ki, Mana, or Chi; it's "Rea", an abbreviation of 'reality'.
+Pepper and Carrot inhabit the magical land of Hereva. Hereva was born from the magical forces known as "Chaos and Evolutions". "Chaos and Evolutions" (as they are known) exist within the cosmos and Hereva formed when the magic elements of the cosmos evolved from the chaos. Herava's magical nature permeates it so thoroughly that any practitioner of magic will have little difficulty in finding the resources to manipulate some form of magic. Magic is not without discipline though, and practitioners of magic must undergo specialized training in order to properly channel the magical energies within the world. 
 
-Any spells, potions, or summoning will cost a lot to the practicer in Rea units. One can build Rea units through mixing multiple factors :
-- Summoning or time/duration for makign something
-- Attention/Dedication/Care
-- Emotional engagement into something
+Magic in Hereva is unlike our concepts of Ki, Mana or Chi. Because magic formed the universe it is called "Rea", which is an abbreviation of "Reality".  Rea is quantifiable in units, and each unit can be used to create spells, mix potions, or summon monsters. Rea can be quite costly to procure but it can be harnessed by the following methods:
+
+- The process of summoning
+- The time or duration while making something
+- Attention, Dedication, or Care
+- Emotional engagement
+
+Rea can be loosely thought of as collecting the by-products of a task. By concentrating on making a potion for a loved one the practitioner can harness some of the Rea used in creating the potion. Conversely if there is no attachment, or if the practitioner is careless then the Rea is lost and the Rea must be obtained via other more costly means. 
 
 # History
 
