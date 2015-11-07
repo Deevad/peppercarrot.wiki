@@ -63,7 +63,7 @@
 * **Pet**: Mango, a black cockerel. He secretly wants to rule the world.
 * **Hobby**: Geek who enjoys animating machinery or re-animating the dead.
 * **Theme**: industry, Voodoo, Necromancy (death, decomposition, bones, cemeteries), robots, mechanic.
-* **Family**: Princess of Qualicity, Spoiled heavily by her father, the king.
+* **Family**: Princess of Qualicity. Spoiled heavily by her father, the king.
 * **Motivation**: Inventing a new kind of magic based on logical and physical law, allowing all people to use magic, not just witches.
 * **Episode**: ep06, ep09
 * **Known potion/Spell**: Potion of Zombification (ep06)
@@ -116,4 +116,4 @@
 
 * **Age**: 14
 * **Episode**: ep11 ( not him, but his appearance )
-* **Description**: As-yet-uncrowned prince, and future king of Acren. Orphaned after the death of his parents The King and Queen of Acren (ep11).
+* **Description**: Prince, and as-yet-uncrowned king of Acren. Orphaned after the death of his parents The King and Queen of Acren (ep11).
