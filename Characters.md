@@ -47,8 +47,8 @@
 * **Pet**: Yuzu, a young two tailed magical fox (kitsune).
 * **Hobby**: observing life around, being aware on her role within life.
 * **Theme**: other worlds, mystic, ghost, life, regeneration, grow, energy.
-* **Motivations**: To have a soft life and die in peace.
-* **Family**: "The sky is my father and the land is my mother".
+* **Motivations**: To live a quiet life and die in peace, guided by the unknowable winds.
+* **Family**: Selected by Ah.
 * **Episode**: ep06, ep09
 * **Known potion/Spell**: Potion of Giant Monster (ep06)
 
