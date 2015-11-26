@@ -109,7 +109,7 @@ Summoning a Chaosahn black hole (book7, *Gravitational fields*) (ep12)
 
 * **Age**: 48
 * **Episode**: ep06
-* **Description**: Mayor of Komona. Organized and spoke at the potion challenge.
+* **Description**: Mayor of Komona. Organized and spoke at the potion contest (ep06).
 
 
 # Prince Acren
