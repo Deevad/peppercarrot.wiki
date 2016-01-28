@@ -78,7 +78,9 @@ Summoning a Chaosahn black hole (book7, *Gravitational fields*) (ep12)
 * **Episode**: ep05
 
 
-# Thym
+# Thyme
+
+![Thyme](http://www.peppercarrot.com/extras/wiki/chara_thyme.jpg)
 
 * **Age**: 116
 * **Magic**: **Chaosah**
@@ -89,18 +91,22 @@ Summoning a Chaosahn black hole (book7, *Gravitational fields*) (ep12)
 
 # Cayenne
 
+![Cayenne](http://www.peppercarrot.com/extras/wiki/chara_cayenne.jpg)
+
 * **Age**: 56
 * **Magic**: **Chaosah**
-* **Description**: A psychotic, rigid, tall and thin witch of Chaosah.
+* **Description**: A psychotic, rigid, tall and thin witch of Chaosah. Spell teacher of Pepper.
 * **Episode**: ep11, ep12
 * **Known potion/Spell**: Throwing fire with her eyes (ep11), Spell cancellation (ep12)
 
 
 # Cumin
 
+![Cumin](http://www.peppercarrot.com/extras/wiki/chara_cumin.jpg)
+
 * **Age**: 62
 * **Magic**: **Chaosah**
-* **Description**: A bon-vivant witch of Chaosah.
+* **Description**: A bon-vivant witch of Chaosah, potion and ingredients teacher of Pepper.
 * **Episode**: ep11
 * **Known potion/Spell**: Transformation into a bat (ep11)
 
