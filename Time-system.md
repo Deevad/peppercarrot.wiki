@@ -26,4 +26,4 @@ The weeks in Hereva have six days. Each days has a name in relation with one of 
 * **Eggday**: Coming from the english word 'egg', this is the well known symbol for many representation of life. This is the day in relation to 'Hippiah'.
 
 
-* **Fukuday**: Coming from the god Fukurokuju ( fuku meaning "happiness" ). He is one of the Seven Lucky Gods in Japanese mythology. This day is in relation to the magic of 'Ah'. _Character in relation : Shichimi_
+* **Fookuday**: Coming from the god Fukurokuju ( fuku meaning "happiness" ). He is one of the Seven Lucky Gods in Japanese mythology. This day is in relation to the magic of 'Ah'. _Character in relation : Shichimi_
