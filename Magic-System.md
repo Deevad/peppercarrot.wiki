@@ -51,4 +51,4 @@ Rea use is must be replenished from time to time. While Rea can be replenished i
 
 ## Wars between Magmah and Aquah
 
-A famous war opposed the **Kielbasah** and the **Wharrgarblah** school. At this time, the two schools were named respectively **Magmah** and **Aquah**. It was accepted that the winner of the war would choose a name for the looser. Centuries of intense war followed, and many died. The **high council of Ah** decided they both lost, and renamed them.
+In the distant past there was a famous war between the **Kielbasah** and the **Wharrgarblah** schools. At the time, the two schools were named respectively **Magmah** and **Aquah**. It was accepted that the winner of the war would choose a name for the looser. Centuries of intense war followed, and many died. The **High Council of Ah** decided they both lost, and renamed both of them.
