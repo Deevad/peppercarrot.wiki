@@ -33,11 +33,11 @@ The Great Tree of Komona (or more colloquially "The Great Tree") is the most rev
 
 One night during a particularly frightful thunderstorm The Great Tree was hit by lightning. The lightning split one of the limbs of the tree with a loud crack that shook the city of Komona like an earthquake. The branch that snapped off flew upward and gradually returned to a curious orbit around The Great Tree. Strangely there is no sign of where the lightning struck as The Great Tree healed itself almost as quickly as the lightning strike itself. The limb became the satellite known as Kerberos, and the residents (eager to live in such a special place) flocked to the newly formed city. 
 
-Attempts to procure the sap from The Great Tree have met with little success.
+There is a rumor that the sap of The Great Tree might be harvested to create flying potions, but attempts to tap the tree to harvest the sap have met with the tree's remarkable healing powers. Many failed attempts have resulted in broken spigots (or worse) and Komona has forbidden any future attempts as a safety precaution. But the lure is great and some unsavory types have offered large rewards should the sap ever be extracted.
 
 ## Kerberos
 
-Komona has a mini-floating tree satellite where the ultra-rich live in a magically protected community. Only those who know the secret "knock spell" gain access to the community and visitors are rarely permitted. 
+The Great Tree of Komona was struck by lightning and the mini-floating city of Kerberos formed when the limb of The Great Tree split and formed a spherical tree all its own. Kerberos floats as a satellite of Komona, and only the ultra-rich can afford to live in Kerberos's magically protected community. Only those who know the secret "knock spell" gain access to the community. So strong is the spell that even those who fly by Kerberos cannot see through the branches.
 
 
 # Qualicity
