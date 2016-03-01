@@ -8,6 +8,8 @@ Pepper and Carrot inhabit the magical land of Hereva. Hereva was born from the m
 
 Pepper and her cat Carrot live in a house overlooking the forest near the village of "Squirrel's End".  The house is a strange combination, fusing one of the trees of the forest with conventional building materials. It is unclear whether Pepper's house is magically entwined with a tree or if the tree grew around her house. Perhaps both, as the tree continues to grow into the house. Outside of the house is a mailbox with the number "33" on it, and a sign: "WARNING - WITCH PROPERTY". It's doubtful anyone has ever read or would ever heed this sign as Pepper set countless traps in the forest surrounding her house. The traps are effective, and have kept the dangers of the forest and the idly curious from disturbing Pepper and her work. Sometimes she remembers to release those caught in her traps, but even invited guests have a tendency to fall victim when Pepper forgets to deactivate the traps.
 
+Little is known if there are other folks living in the house but the other witches of Chaosah tutor Pepper at her home, working to bring her up as a "True Witch of Chaosah".
+
 Flora and fauna around Pepper's house tend to exhibit strange behaviors. At one point the ants near her house were able to understand the whole of mathematics as the result of a potion tossed from Pepper's house. Whether they were able to do anything with that knowledge is unclear. 
 
 ## Squirrel's End
@@ -25,11 +27,15 @@ The flying city of Komona is city built around the base of giant floating tree. 
 
 ## Kerberos
 
-Komona has a mini-floating tree satellite where the ultra-rich live in a magically protected community. Only those who know the secret "knock spell" gain access to the community and visitors are rarely permitted.
+Komona has a mini-floating tree satellite where the ultra-rich live in a magically protected community. Only those who know the secret "knock spell" gain access to the community and visitors are rarely permitted. 
 
 
 # Qualicity
 
 ![Qualicity](http://www.peppercarrot.com/extras/wiki/place_qualicity.jpg)
 
-Qualicity is a large industrial city lost in the middle of a large desert within the Technologist-Union. Qualicity is most known for manufacturing many inexpensive (or, if you live outside of the city, cheap) objects in Hereva are built in Qualicity. Many clockwork and mechanical automatons work in the vast manufacturing centers while most of the population of Qualicity either maintain the mechanical constructs or perform other maintenance throughout the city. Coriander is the daughter of King of Qualicity.
+Qualicity is a large industrial city lost in the middle of a large desert within the Technologist-Union. Qualicity is most known for manufacturing a variety of objects. Many mechanical gizmos find their way into Hereva from Qualicity, though certain areas of Hereva are less welcoming of such mechanical contraptions. Qualicity was renowned for their quality mechanical work, but over time they have given way to building to a price and flooding the market in the process. Many clockwork and mechanical automatons work in the vast manufacturing centers while most of the population of Qualicity either maintain the mechanical constructs or perform other maintenance throughout the city.
+
+Qualicity is also known for it's predominant magical system, Zombiah. This magical system concerns itself with animating non-living things. This includes formerly-living things. During periods of extreme scarcity the factories have been maintained by formerly living beings. As part of their treaty with Ah the Technologist Union agreed to severely curtail their use of Zombiah as practitioners of Ah find the binding of spirits anathema to the spirit's true form. Zombiah is still practiced, but the treaty limited its use. The exact terms of the treaty are sealed, visible only to select members via a magical lock-box, but the use of Zombiah on non-living human beings dropped dramatically. Perhaps the drop occurred because resources were freed up from the war effort. Speculation abounds, but few wish to test their theories lest the treaty magically break and the terrible war resume.  
+
+Coriander is the daughter of King of Qualicity.
