@@ -1,8 +1,8 @@
 In Hereva (the world of Pepper&Carrot), the magic system is not a classic witchcraft's pentacle. It would be too banal, and Hereva hates banality.
 Hereva's magic-system, or **"Chaos&Evolutions"** contains six main magics. From bottom to top:
 
-![Chaos&Evolutions](http://www.peppercarrot.com/data/images/artworks/2015-06-09_pepper-and-carrot_magic-system_final_hi.jpg)
-The "Chaos&Evolutions" impossible triangle [full resolution here](http://www.peppercarrot.com/data/images/artworks/2015-06-09_pepper-and-carrot_magic-system_final_hi.jpg)
+![Chaos&Evolutions](http://www.peppercarrot.com/0_sources/0ther/artworks/low-res/2015-06-08_magic-system-of-hereva_by-David-Revoy.jpg)
+The "Chaos&Evolutions" impossible triangle [full resolution here](http://www.peppercarrot.com/0_sources/0ther/artworks/hi-res/2015-06-08_magic-system-of-hereva_by-David-Revoy.jpg)
 
 ## Chaosah :
 Chaosah is at the base of the impossible triangle, and forms the basis of every other magic in Hereva. It's the house of **time, gravity, nuclear effects and also underground divine forces**. Some have postulated that Chaosah magic flows and controls all of the magic on Hereva in minute ways, but Chaosah practitioners tend to work in closed quarters and are loathe to share their magical secrets. Chaosah magic, more than other magical systems,  values practical magic over flashy displays (and instances where this is not heeded have shown exceptional consequences). Chaosah magic can alter the shape and size of living beings, and can even open portals (black holes) into worlds outside of Hereva. Chaosah has no official schools, preferring instead to use their own recruiting methods.
