@@ -19,9 +19,12 @@ Mega-hairgrowth Potion (ep12),
 Smoke Potion (ep12),
 Stink bubbles (ep12),
 Summoning a Chaosahn black hole (book7, *Gravitational fields*) (ep12)
-History: Pepper was raised in an orphanage at Squirrel's End. At an early age she showed an aptitude for magic and was enrolled in the Hippiah school of magic. While she excelled at magic she also excelled at driving her instructors batty with various traps, potions, and other hijinks. When her instructors insisted she make vegetables grow and taste goood she would instead make them iridescent and taste like soap.
 
-When the witches of Chaosah visited the Hippiah school to look for a potential student Pepper's instructors immediately offered up her name. This suited Pepper just fine because while she loved her home she felt the only thing that would grow there were fruits and vegetables and not her. Little did she realize that her instructors offered her to get rid of her so they could a) teach in peace and b) get rid of the witches of Chaosah, who had a reputation of bringing the ire of Ah with them. It only took a little prodding for the villagers to help get Pepper a house in the forest of Squirrel's End since the alternative would be for her to live in the village proper.
+**History**: 
+
+Pepper was raised in an orphanage at Squirrel's End. At an early age she showed an aptitude for magic and was enrolled in the Hippiah school of magic. While she excelled at magic she also excelled at driving her instructors batty with various traps, potions, and other hijinks. When her instructors insisted she make vegetables grow and taste goood she would instead make them iridescent and taste like soap.
+
+When the witches of Chaosah visited the Hippiah school to look for a potential student Pepper's instructors immediately offered up her name. This suited Pepper just fine because while she loved her home she felt the only thing that would grow there would be everything but her. Little did she realize that her instructors were only too happy to be rid of her so they could **a)** teach in peace and **b)** get rid of the witches of Chaosah, who had a reputation of bringing the ire of Ah with them. It only took a little prodding for the villagers to help get Pepper a house in the forest of Squirrel's End since the alternative would be for her to live in the village proper.
 
 # Saffron
 
