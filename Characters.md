@@ -9,7 +9,7 @@
 * **Theme**: Particles, galaxies, black-holes, total-mess, deconstruction, emptiness, fulness, infinity, paradox.
 * **Family**: Orphaned, educated in the Squirrel's End orphanage.
 * **Motivation**: Find respect, love and friends by being the best witch.
-* **Magic**: Magic of Pepper is **Chaosah**, the hardcore magic of the chaos. She is the last practitioner of it. Her tools: entropy, gravity, time paradox, space deformations. She has the fabric of the universe law in her hands. It's easier for her to make mini local big-bang and mini blackholes, or reverse time for a second than just opening a fire, or healing someone. She also can switch multiverses and dimensions. Summoning demons or creatures from other worlds is possible to her. Her potions are also made around this themes.
+* **Magic**: Magic of Pepper is **Chaosah**, the base magic of the chaos. She is the only living practitioner of it. Her tools: entropy, gravity, time paradox, space deformations. She has the fabric of the universe law in her hands. It's easier for her to make mini local big-bang and mini blackholes, or reverse time for a second than just opening a fire, or healing someone. She also can switch multiverses and dimensions. Summoning demons or creatures from other worlds is possible to her. Her potions are also made around this themes.
 * **Known potion/Spell**: Potion of Flight (ep01),
 Potion of growing/shrinking size for her and Carrot (ep05),
 Summoning three demons of Chaosah (book1, *Incantations for Demons of Chaosah*) (ep08),
@@ -19,7 +19,9 @@ Mega-hairgrowth Potion (ep12),
 Smoke Potion (ep12),
 Stink bubbles (ep12),
 Summoning a Chaosahn black hole (book7, *Gravitational fields*) (ep12)
+History: Pepper was raised in an orphanage at Squirrel's End. At an early age she showed an aptitude for magic and was enrolled in the Hippiah school of magic. While she excelled at magic she also excelled at driving her instructors batty with various traps, potions, and other hijinks. When her instructors insisted she make vegetables grow and taste goood she would instead make them iridescent and taste like soap.
 
+When the witches of Chaosah visited the Hippiah school to look for a potential student Pepper's instructors immediately offered up her name. This suited Pepper just fine because while she loved her home she felt the only thing that would grow there were fruits and vegetables and not her. Little did she realize that her instructors offered her to get rid of her so they could a) teach in peace and b) get rid of the witches of Chaosah, who had a reputation of bringing the ire of Ah with them. It only took a little prodding for the villagers to help get Pepper a house in the forest of Squirrel's End since the alternative would be for her to live in the village proper.
 
 # Saffron
 
