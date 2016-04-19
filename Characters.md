@@ -26,6 +26,8 @@ Pepper was raised in an orphanage at Squirrel's End. At an early age she showed 
 
 When the witches of Chaosah visited the Hippiah school to look for a potential student Pepper's instructors immediately offered up her name. This suited Pepper just fine because while she loved her home she felt the only thing that would grow there would be everything but her. Little did she realize that her instructors were only too happy to be rid of her so they could **a)** teach in peace and **b)** get rid of the witches of Chaosah, who had a reputation of bringing the ire of Ah with them. It only took a little prodding for the villagers to help get Pepper a house in the forest of Squirrel's End since the alternative would be for her to live in the village proper.
 
+Being a witch of Chaosah is not particularly lucrative, and several times Pepper has not had enough Ko to afford even modest ingredients for her potions. It wasn't until the recent potion challenge (ep3) that Pepper had any kind of money, and had to augment her broom with additional potions and Rea for flight (Komonan wood brooms require much less Rea to fly, and fetch a hefty price). Even with her considerable skill there have been a few times where she's had to make in-flight adjustments.
+
 # Saffron
 
 ![Saffron](http://www.peppercarrot.com/extras/wiki/chara_saffron.jpg)
@@ -37,7 +39,7 @@ When the witches of Chaosah visited the Hippiah school to look for a potential s
 * **Hobby**: Working to be more rich and famous.
 * **Theme**: Urban, metal, gems, forge, glass, mirrors, shining, rocks, caves.
 * **Family**: Orphaned, educated in the Komona orphanage.
-* **Motivations**: Being the best witch and restoring the name of her magic school to 'Magmah'.
+* **Motivations**: Being the best witch and restoring the prestige of her magic school, 'Magmah'.
 * **Episode**: ep01, ep03, ep06, ep09
 * **Known potion/Spell**: Potion of Poshness (ep06)
 
@@ -66,8 +68,8 @@ When the witches of Chaosah visited the Hippiah school to look for a potential s
 * **Magic**: Zombiah
 * **Place**: Qualicity, an industrial city from the Technologist Union.
 * **Pet**: Mango, a black cockerel. He secretly wants to rule the world.
-* **Hobby**: Geek who enjoys animating machinery or re-animating the dead.
-* **Theme**: Industry, voodoo, necromancy (death, decomposition, bones, cemeteries), robots, mechanic.
+* **Hobby**: Geek who enjoys bringing life to non-living beings.
+* **Theme**: Industry, voodoo, necromancy (reanimation of non-living beings), robotics, maker.
 * **Family**: Princess of Qualicity. Spoiled heavily by her father, the king.
 * **Motivation**: Inventing a new kind of magic based on logical and physical law, allowing all people to use magic, not just witches.
 * **Episode**: ep06, ep09
@@ -77,7 +79,7 @@ When the witches of Chaosah visited the Hippiah school to look for a potential s
 # Fairies
 
 * **Age**: Presumed infinite
-* **Magic**: **Chaosah**
+* **Magic**: Unknown, although presumed to be a variant of **Chaosah** magic.
 * **Place**: Magic fairy grot, forest of Squirrel's End.
 * **Hobby**: Appearing around and granting wish to strangers.
 * **Episode**: ep05
