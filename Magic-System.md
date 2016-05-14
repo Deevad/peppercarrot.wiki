@@ -11,7 +11,7 @@ During the great war all of the members of Chaosah were wiped out by the forces 
 
 ### A True Witch of Chaosah:
 * "[is a] mean witch of Chaosah." (ep. 11)
-* [commands] fear, obedience and respect." (ep. 11)
+* "[commands] fear, obedience and respect." (ep. 11)
 * "...has influence over the powerful!" (ep. 11)
 * "...does not use magic for daily chores." (ep. 12)
 * (regarding frivolous potions) "...wouldn't create these kinds of potions." (ep. 12)
