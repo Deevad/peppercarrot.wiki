@@ -103,3 +103,27 @@
 * **Place**: Sea side.
 * **Descriptions**: A very big fish eating small island and every sea creatures.
 * **Episode**: ep10
+
+# Red Dragon (Fire Dragon)
+* **Type**: Dragon
+* **Place**: Caves
+* **Description**: A scaly, horned dragon with three horns on either side of its head and two horns on top. They have a crest near the back of their head with additional horns protruding. They are winged creatures and protect their lairs with fiery breath.
+* **Episode**: ep14
+
+# Air Dragon
+* **Type**: Dragon
+* **Place**: Flying above Hereva
+* **Description**: Air Dragons have webbing on the sides of their long, aerodynamic heads. They are green in color, and are seen briefly in episode 14.
+* **Episode**: ep14
+
+# Swamp Dragon
+* **Type**: Dragon
+* **Place**: In the Swamps of Hereva
+* **Description**: Swamp Dragons are muddy creatures in the swamps of Hereva. They are normally docile creatures, but can project a forceful spray of mud at oncoming attackers.
+* **Episode**: ep14
+
+# Lightning Dragon
+* **Type**: Dragon
+* **Place**: In the Mountains of Hereva
+* **Description**: Lightning Dragons are elemental creatures made of pure energy. They are usually seen in their fearsome dragon form. They tend to be more curious than aggressive and take great pleasure in their occasional visitors.
+* **Episode**: ep14
