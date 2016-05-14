@@ -9,6 +9,14 @@ Chaosah is at the base of the impossible triangle, and forms the basis of every 
 
 During the great war all of the members of Chaosah were wiped out by the forces of Ah. This upset the balance of Hereva and caused The Great Tree to perish, leaking Rea throughout the land. Realizing Chaosah was an integral part of the magic of Hereva the adepts of Ah recruited Zombiah to resurrect enough of Chaosah to train an heir. Only three of the witches of Chaosah were able to be adequately resurrected: Cayenne, Thyme and Cumin. Once the witches of Chaosah returned the balance of Hereva was restored. As part of their return they are charged with producing an heir for the school of Chaosah as their resurrection prevents them from continuing it themselves.
 
+### A True Witch of Chaosah:
+* "[is a] mean witch of Chaosah." (ep. 11)
+* [commands] fear, obedience and respect." (ep. 11)
+* "...has influence over the powerful!" (ep. 11)
+* "...does not use magic for daily chores." (ep. 12)
+* (regarding frivolous potions) "...wouldn't create these kinds of potions." (ep. 12)
+
+
 ## Magmah :
 Magmah is at the middle-right of the triangle, and like Hippiah is considered a major school of magic. It's the house of **cooking, baking, grilling, boiling, frying, steaming, toasting** but also is the house of **alchemy and rare metals**. Like Hippiah it is a  well documented magic school, though not as open as Hippiah. Adepts of Magmah tend to use a blend of Hippiah and Magmah magic to create amazing dishes, as well as strong materials for other magical schools (notably Zombiah, which uses those materials for their animating purposes.) Magmah is a part of daily-life, and has found uses in both the home as well as for wars and industry. During the great crisis the school of Magmah realized (along with the school of Hippiah) that they could do more good in teaching a diluted form of their magic to the peoples of Hereva. Because of this most folks on Hereva know a small portion of Magmah, though the difference between a dabbler and an adept is huge. Magmah hosts an occasional contest for determining who has best mastered the techniques of Magmah. Competition is fierce and those who make it through the rigorous tests and trials are considered for deeper studies.
 
@@ -39,6 +47,8 @@ Occasionally adepts of Ah leave markings on their journey for the others to find
 
 Ah was responsible for the destruction of Chaosah during the great war. What ended the war almost ended Hereva itself, and Ah realized without Chaosah the world of Hereva would suffer a magical imbalance that would drain herevah of magic itself. They enlisted a chastened Zombiah to resurrect the viable members of Chaosah, and keep a close eye on Chaosah an their attempts at securing an heir. Using Zombiah again to resurrect Chaosah will never happen again if Ah has any say in it.
 
+### A True Witch of Ah: 
+* (relating to comfort) "...must not live in that fashion" (ep. 13)
 
 # Unit
 
