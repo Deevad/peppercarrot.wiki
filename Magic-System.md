@@ -1,10 +1,10 @@
 In Hereva (the world of Pepper&Carrot), the magic system is not a classic witchcraft's pentacle. It would be too banal, and Hereva hates banality.
-Hereva's magic-system, or **"Chaos&Evolutions"** contains six main magics. From bottom to top:
+Hereva's magic-system, or **"Chaos & Evolutions"** contains six main magics. From bottom to top:
 
 ![Chaos&Evolutions](http://www.peppercarrot.com/0_sources/0ther/artworks/low-res/2015-06-08_magic-system-of-hereva_by-David-Revoy.jpg)
-The "Chaos&Evolutions" impossible triangle [full resolution here](http://www.peppercarrot.com/0_sources/0ther/artworks/hi-res/2015-06-08_magic-system-of-hereva_by-David-Revoy.jpg)
+The "Chaos & Evolutions" impossible triangle [full resolution here](http://www.peppercarrot.com/0_sources/0ther/artworks/hi-res/2015-06-08_magic-system-of-hereva_by-David-Revoy.jpg)
 
-## Reading the "Chaos&Evolutions" impossible triangle :
+## Reading the "Chaos & Evolutions" impossible triangle :
 
 Starting from the bottom is *Chaosah*, the primal forces of chaos and physics. Moving to the left we see *Aquah*, the fusion of the forces of chaos and the spirit; quiet and flowing. On the top left is *Ah*, representing the evolution into spiritual beings (beings requiring no physical form). Moving right is *Hippiah*, the evolution of the spiritual and the material to enact growth. Top-right is *Zombiah*, with an emphasis on keeping the spiritual with the physical. Moving down towards chaos is *Magmah*, combining the physical with chaos in ever-changing alchemy.
 
@@ -54,10 +54,10 @@ Ah was responsible for the destruction of Chaosah during the great war. What end
 ### A True Witch of Ah: 
 * (relating to comfort) "...must not live in that fashion" (ep. 13)
 
-# Unit
+# Magical Unit (Rea)
 
 
-Pepper and Carrot inhabit the magical land of Hereva. Hereva was born from the magical forces known as "Chaos and Evolutions". "Chaos and Evolutions" (as they are known) exist within the cosmos and Hereva formed when the magic elements of the cosmos evolved from the chaos. Herava's magical nature permeates it so thoroughly that any practitioner of magic will have little difficulty in finding the resources to manipulate some form of magic. Magic is not without discipline though, and practitioners of magic must undergo specialized training in order to properly channel the magical energies within the world. 
+Pepper and Carrot inhabit the magical land of Hereva. Hereva was born from the magical forces known as "Chaos & Evolutions". "Chaos & Evolutions" (as they are known) exist within the cosmos and Hereva formed when the magic elements of the cosmos evolved from the chaos. Herava's magical nature permeates it so thoroughly that any practitioner of magic will have little difficulty in finding the resources to manipulate some form of magic. Magic is not without discipline though, and practitioners of magic must undergo specialized training in order to properly channel the magical energies within the world. 
 
 Magic in Hereva is unlike our concepts of Ki, Mana or Chi. Because magic formed the universe it is called "Rea", which is an abbreviation of "Reality".  Rea is quantifiable in units, and each unit can be used to create spells, mix potions, or summon monsters. Rea can be quite costly to procure but it can be harnessed by the following methods:
 
