@@ -121,6 +121,10 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 * **Episode**: ep11
 * **Known potion/Spell**: Transformation into a bat (ep11)
 
+**History**: 
+
+Cumin started off as an apprentice of Thyme. Despite being in her sixties and an accomplished witch she still suffers under the apprentice relationship; being bossed around almost instinctively by the older witch. Cumin's specialty is creating potions and teaches Pepper how to craft potent potions. Perhaps the reason Pepper creates potions over other means of incantation relates to how approachable Cumin is compared to the remaining witches of Chaosah.
+
 
 # Mayor of Komona
 
