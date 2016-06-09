@@ -50,7 +50,9 @@ Ah is at the top-left of the triangle, and it's the last sub-school of 'Evolutio
 
 Occasionally adepts of Ah leave markings on their journey for the others to find. What these markings say is still a mystery but those who attempt to deface the markings have regretted their careless decision.
 
-Ah was responsible for the destruction of Chaosah during the great war. What ended the war almost ended Hereva itself, and Ah realized without Chaosah the world of Hereva would suffer a magical imbalance that would drain herevah of magic itself. They enlisted a chastened Zombiah to resurrect the viable members of Chaosah, and keep a close eye on Chaosah an their attempts at securing an heir. Using Zombiah again to resurrect Chaosah will never happen again if Ah has any say in it.
+Ah is primarily located in the land of the setting moons, which not only refers to the location where the moons of Hereva set, but also the dragons who find comfort in their last days. Ah and the dragons live peacefully together; the dragons finding comfort in a spiritual place, and Ah in guiding the spirits of the dragons to the heavens.
+
+Ah was responsible for the destruction of Chaosah during the great war. What ended the war almost ended Hereva itself, and Ah realized without Chaosah the world of Hereva would suffer a magical imbalance that would drain Hereva of magic itself. They enlisted a chastened Zombiah to resurrect the viable members of Chaosah, and keep a close eye on Chaosah an their attempts at securing an heir. Using Zombiah again to resurrect Chaosah will never happen again if Ah has any say in it.
 
 ### A True Witch of Ah: 
 * (relating to comfort) "...must not live in that fashion" (ep. 13)
