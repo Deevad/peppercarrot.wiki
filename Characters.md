@@ -60,7 +60,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 * **Motivations**: To live a quiet life and die in peace, guided by the unknowable winds.
 * **Family**: Selected by Ah.
 * **Clothing**: Shichimi wears a hair-piece fashioned from the bone of one of the dragons near the temples of Ah. What it signifies and how she obtained it is known only to her. Her garments are a simple robe and wrap, similar to a kimono.
-* **Episode**: ep06, ep09, ep13
+* **Episode**: ep06, ep09, ep13, ep17
 * **Known potion/Spell**: Potion of Giant Monster (ep06)
 
 
@@ -76,7 +76,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 * **Theme**: Industry, voodoo, necromancy (reanimation of non-living beings), robotics, maker.
 * **Family**: Princess of Qualicity. Spoiled heavily by her father, the king.
 * **Motivation**: Inventing a new kind of magic based on logical and physical law, allowing all people to use magic, not just witches.
-* **Episode**: ep06, ep09
+* **Episode**: ep06, ep09, ep13
 * **Known potion/Spell**: Potion of Zombification (ep06)
 
 
@@ -96,7 +96,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 * **Age**: 116
 * **Magic**: **Chaosah**
 * **Description**: The small and wise leader of the Chaosah witches.
-* **Episode**: ep11
+* **Episode**: ep11, ep14, ep15, ep16, ep17
 * **Known potion/Spell**: She transform herself into the Prince Acren (ep11)
 
 
@@ -107,7 +107,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 * **Age**: 56
 * **Magic**: **Chaosah**
 * **Description**: A psychotic, rigid, tall and thin witch of Chaosah. Spell teacher of Pepper.
-* **Episode**: ep11, ep12
+* **Episode**: ep11, ep12, ep14, ep16, ep17
 * **Known potion/Spell**: Throwing fire with her eyes (ep11), Spell cancellation (ep12)
 
 
@@ -118,7 +118,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 * **Age**: 62
 * **Magic**: **Chaosah**
 * **Description**: A bon-vivant witch of Chaosah, potion and ingredients teacher of Pepper.
-* **Episode**: ep11
+* **Episode**: ep11, ep14, ep17
 * **Known potion/Spell**: Transformation into a bat (ep11)
 
 **History**: 
