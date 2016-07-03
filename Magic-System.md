@@ -1,13 +1,26 @@
 In Hereva (the world of Pepper&Carrot), the magic system is not a classic witchcraft's pentacle. It would be too banal, and Hereva hates banality.
-Hereva's magic-system, or **"Chaos&Evolutions"** contains six main magics. From bottom to top:
+
+Hereva's magic-system, or **"Chaos & Evolutions"** contains six main magics. They are represented on the Impossible Triangle diagram.
 
 ![Chaos&Evolutions](http://www.peppercarrot.com/0_sources/0ther/artworks/low-res/2015-06-08_magic-system-of-hereva_by-David-Revoy.jpg)
-The "Chaos&Evolutions" impossible triangle [full resolution here](http://www.peppercarrot.com/0_sources/0ther/artworks/hi-res/2015-06-08_magic-system-of-hereva_by-David-Revoy.jpg)
+The "Chaos & Evolutions" impossible triangle [full resolution here](http://www.peppercarrot.com/0_sources/0ther/artworks/hi-res/2015-06-08_magic-system-of-hereva_by-David-Revoy.jpg)
+
+## Reading the "Chaos & Evolutions" impossible triangle :
+
+Starting from the bottom is **Chaosah**, harnessing the primal forces of chaos and physics. Moving to the left we see **Aquah**, the fusion of the forces of chaos and the spirit; quiet and flowing. On the top left is **Ah**, representing the evolution into spiritual beings (beings requiring no physical form). Moving right is **Hippiah**, the evolution of the spiritual and the material to enact growth. Top-right is **Zombiah**, with an emphasis on keeping the spiritual with the physical. Moving down towards chaos is **Magmah**, combining the physical with chaos in ever-changing alchemy.
 
 ## Chaosah :
 Chaosah is at the base of the impossible triangle, and forms the basis of every other magic in Hereva. It's the house of **time, gravity, nuclear effects and also underground divine forces**. Some have postulated that Chaosah magic flows and controls all of the magic on Hereva in minute ways, but Chaosah practitioners tend to work in closed quarters and are loathe to share their magical secrets. Chaosah magic, more than other magical systems,  values practical magic over flashy displays (and instances where this is not heeded have shown exceptional consequences). Chaosah magic can alter the shape and size of living beings, and can even open portals (black holes) into worlds outside of Hereva. Chaosah has no official schools, preferring instead to use their own recruiting methods.
 
 During the great war all of the members of Chaosah were wiped out by the forces of Ah. This upset the balance of Hereva and caused The Great Tree to perish, leaking Rea throughout the land. Realizing Chaosah was an integral part of the magic of Hereva the adepts of Ah recruited Zombiah to resurrect enough of Chaosah to train an heir. Only three of the witches of Chaosah were able to be adequately resurrected: Cayenne, Thyme and Cumin. Once the witches of Chaosah returned the balance of Hereva was restored. As part of their return they are charged with producing an heir for the school of Chaosah as their resurrection prevents them from continuing it themselves.
+
+### A True Witch of Chaosah:
+* "[is a] mean witch of Chaosah." (ep. 11)
+* "[commands] fear, obedience and respect." (ep. 11)
+* "...has influence over the powerful!" (ep. 11)
+* "...does not use magic for daily chores." (ep. 12)
+* (regarding frivolous potions) "...wouldn't create these kinds of potions." (ep. 12)
+
 
 ## Magmah :
 Magmah is at the middle-right of the triangle, and like Hippiah is considered a major school of magic. It's the house of **cooking, baking, grilling, boiling, frying, steaming, toasting** but also is the house of **alchemy and rare metals**. Like Hippiah it is a  well documented magic school, though not as open as Hippiah. Adepts of Magmah tend to use a blend of Hippiah and Magmah magic to create amazing dishes, as well as strong materials for other magical schools (notably Zombiah, which uses those materials for their animating purposes.) Magmah is a part of daily-life, and has found uses in both the home as well as for wars and industry. During the great crisis the school of Magmah realized (along with the school of Hippiah) that they could do more good in teaching a diluted form of their magic to the peoples of Hereva. Because of this most folks on Hereva know a small portion of Magmah, though the difference between a dabbler and an adept is huge. Magmah hosts an occasional contest for determining who has best mastered the techniques of Magmah. Competition is fierce and those who make it through the rigorous tests and trials are considered for deeper studies.
@@ -37,13 +50,17 @@ Ah is at the top-left of the triangle, and it's the last sub-school of 'Evolutio
 
 Occasionally adepts of Ah leave markings on their journey for the others to find. What these markings say is still a mystery but those who attempt to deface the markings have regretted their careless decision.
 
-Ah was responsible for the destruction of Chaosah during the great war. What ended the war almost ended Hereva itself, and Ah realized without Chaosah the world of Hereva would suffer a magical imbalance that would drain herevah of magic itself. They enlisted a chastened Zombiah to resurrect the viable members of Chaosah, and keep a close eye on Chaosah an their attempts at securing an heir. Using Zombiah again to resurrect Chaosah will never happen again if Ah has any say in it.
+Ah is primarily located in the land of the setting moons, which not only refers to the location where the moons of Hereva set, but also the dragons who find comfort in their last days. Ah and the dragons live peacefully together; the dragons finding comfort in a spiritual place, and Ah in guiding the spirits of the dragons to the heavens.
+
+Ah was responsible for the destruction of Chaosah during the great war. What ended the war almost ended Hereva itself, and Ah realized without Chaosah the world of Hereva would suffer a magical imbalance that would drain Hereva of magic itself. They enlisted a chastened Zombiah to resurrect the viable members of Chaosah, and keep a close eye on Chaosah an their attempts at securing an heir. Using Zombiah again to resurrect Chaosah will never happen again if Ah has any say in it.
+
+### A True Witch of Ah: 
+* (relating to comfort) "...must not live in that fashion" (ep. 13)
+
+# Magical Unit (Rea)
 
 
-# Unit
-
-
-Pepper and Carrot inhabit the magical land of Hereva. Hereva was born from the magical forces known as "Chaos and Evolutions". "Chaos and Evolutions" (as they are known) exist within the cosmos and Hereva formed when the magic elements of the cosmos evolved from the chaos. Herava's magical nature permeates it so thoroughly that any practitioner of magic will have little difficulty in finding the resources to manipulate some form of magic. Magic is not without discipline though, and practitioners of magic must undergo specialized training in order to properly channel the magical energies within the world. 
+Pepper and Carrot inhabit the magical land of Hereva. Hereva was born from the magical forces known as "Chaos & Evolutions". "Chaos & Evolutions" (as they are known) exist within the cosmos and Hereva formed when the magic elements of the cosmos evolved from the chaos. Herava's magical nature permeates it so thoroughly that any practitioner of magic will have little difficulty in finding the resources to manipulate some form of magic. Magic is not without discipline though, and practitioners of magic must undergo specialized training in order to properly channel the magical energies within the world. 
 
 Magic in Hereva is unlike our concepts of Ki, Mana or Chi. Because magic formed the universe it is called "Rea", which is an abbreviation of "Reality".  Rea is quantifiable in units, and each unit can be used to create spells, mix potions, or summon monsters. Rea can be quite costly to procure but it can be harnessed by the following methods:
 
@@ -86,7 +103,7 @@ But the damage was done. With **Chaosah** destroyed the magic of Hereva was dete
 
 The remaining members from the magic schools were assembled and a treaty was brokered, the results of which are stored in a magic lock-box visible only to select members of the schools. With the treaty came an end the fighting and bloodshed that almost destroyed Hereva.
 
-The **High Council of Ah** determined that both **Magmah** and **Aquah** were to blame for the conflict. Because **Magmah** and **Aquah** began this conflict The **High Council of Ah** ruled that both **Magmah** and **Aquah** should suffer the ultimate shame of being re-named by the other school for 10 years. **Magmah** renamed **Aquah** as **Wharrgarblah**, and **Aquah** renamed **Magmah** as **Kielbasah**. The records for both schools changed immediately and have recently reverted back to their original names.
+The **High Council of Ah** determined that both **Magmah** and **Aquah** were to blame for the conflict. Because **Magmah** and **Aquah** began this conflict The **High Council of Ah** ruled that both **Magmah** and **Aquah** should suffer the ultimate shame of being re-named by the other school for 10 years. **Magmah** renamed **Aquah** as **Wharrgarblah**, and **Aquah** renamed **Magmah** as **Kielbasah**. The records for both schools changed immediately, and all references to the schools were magically altered to use the new names. Having served their sentences the names **Wharrgarblah** and **Kielbasah** have since reverted back to their original names ( **Aquah** and **Kielbasah** respectively ).
 
 Soon after the treaty **Zombiah** focused on animating constructs and creating stronger materials. It's unclear if **Ah** was responsible for **Zombiah**'s change in focus, or if it became more economical to animate constricts than re-animate the  dead. Only those with access to the lock-box know the truth.
 

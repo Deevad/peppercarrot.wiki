@@ -59,7 +59,8 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 * **Theme**: Other worlds, mystic, ghost, life, regeneration, grow, energy.
 * **Motivations**: To live a quiet life and die in peace, guided by the unknowable winds.
 * **Family**: Selected by Ah.
-* **Episode**: ep06, ep09
+* **Clothing**: Shichimi wears a hair-piece fashioned from the bone of one of the dragons near the temples of Ah. What it signifies and how she obtained it is known only to her. Her garments are a simple robe and wrap, similar to a kimono.
+* **Episode**: ep06, ep09, ep13
 * **Known potion/Spell**: Potion of Giant Monster (ep06)
 
 
@@ -119,6 +120,10 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 * **Description**: A bon-vivant witch of Chaosah, potion and ingredients teacher of Pepper.
 * **Episode**: ep11
 * **Known potion/Spell**: Transformation into a bat (ep11)
+
+**History**: 
+
+Cumin started off as an apprentice of Thyme. Despite being in her sixties and an accomplished witch she still suffers under the apprentice relationship; being bossed around almost instinctively by the older witch. Cumin's specialty is creating potions and teaches Pepper how to craft potent potions. Perhaps the reason Pepper creates potions over other means of incantation relates to how approachable Cumin is compared to the remaining witches of Chaosah.
 
 
 # Mayor of Komona

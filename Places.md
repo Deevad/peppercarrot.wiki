@@ -1,6 +1,12 @@
 # Hereva
 Pepper and Carrot inhabit the magical land of Hereva. Hereva was born from the magical forces known as "Chaos and Evolutions". "Chaos and Evolutions" (as they are known) exist within the cosmos and Hereva formed when the magic elements of the cosmos evolved from the chaos. Herava's magical nature permeates it so thoroughly that any practitioner of magic will have little difficulty in finding the resources to manipulate some form of magic. Magic is not without discipline though, and practitioners of magic must undergo specialized training in order to properly channel the magical energies within the world.
 
+Hereva has three moons orbiting it, which are visible during Pink Moon. Hereva is a magical world that resists mapping, with only a few locations remaining still (Ah for instance is always where the three moons set). This may seem strange to those who are more used to concrete locations but for folks in Hereva navigating from one part to another is relatively straightforward provided they can find their bearings. It also helps that most folks on Hereva learn to use magic to help their navigation. Places like Qualicity and Komona send out magical beacons to help less-skilled travelers in finding them (the markets of Komona would be much less traveled without these beacons). Ah is not as easy to find, even though it always exists where the moons of Hereva set for the night.
+
+Many legends have sprung up about the formation of Hereva. Some claim it formed when the dragons of old took to fighting each other long ago. Some even believe the star that Hereva orbits is lit by the fires of those dragons who still wage war with each other. Others theorize that Hereva and its moons formed out of the dust from another magical world.
+
+Hereva has many different creatures roaming through the various lands. Dragons are the oldest of these creatures, and predate the known history of Hereva. Many various creatures roam Hereva, and many more are being discovered after the magical explosion from the Great Tree of Komona ripped apart the magical fabric of Hereva.
+
 # Pepper's House
 
 ![Pepper's house](http://www.peppercarrot.com/extras/wiki/place_pepper-s-house.jpg)
@@ -51,3 +57,12 @@ Qualicity is a large industrial city lost in the middle of a large desert within
 Qualicity is also known for it's predominant magical system, Zombiah. This magical system concerns itself with animating non-living things, and formerly-living things. During periods of extreme scarcity Qualicity has staffed the factories with formerly living beings. As part of their treaty with Ah the Technologist Union agreed to curtail their use of Zombiah as practitioners of Ah find the binding of spirits anathema to the spirit's true form. Zombiah is still practiced, but the use on living beings was curtailed per the terms of the treaty. The exact terms of the treaty are sealed, visible only to select members via a magical lock-box. What is clear is after the war Zombiah limits their practice of re-animation to non-human beings. Whether this was a result of specific terms in the treaty is unclear. Speculation abounds, but few wish to test their theories lest the treaty magically break and the terrible war resume. What is clear is Qualicity is using Zombiah and flourishing with their complex machinery and clockwork beings.
 
 Coriander is the daughter of King of Qualicity, and is the most famous practitioner of Zombiah magic. She lives in the Technologist Union headquarters where she is attended by clockwork servants. She is friends with Pepper and Shichimi and has invited them on several occasions over for a slumber party.
+
+
+# The Temples of Ah
+
+![Temples of Ah](http://www.peppercarrot.com/0_sources/0ther/misc/low-res/2016-06-06_environment-shichimi_ep17_livestream_by-David-Revoy.jpg)
+
+The temples of Ah are located in "the land of the setting moons", where the three moons of Hereva enter "Pink Moon" before drifting off for the day. Ah fashioned their temples atop natural hyperboloid-like structures with long winding stair-cases to reach the platform. Water falls from the edges of these magnificent structures and pools beneath them in teal-colored waters. 
+ 
+The land of the setting moons is also the final resting place for certain dragons of Hereva; who came to this place seeking comfort and peace long before Ah built their temples. The dragons pay little heed to the Ah's practitioners and Ah leaves the dragons in peace. Ah has a beautiful ceremony for the passing of these great creatures, but few outsiders have witnessed it. The ceremony (as explained) calls the spirit of the dragon forth and guides it up to the heavens. As a result the temples sit in juxtoposition between natural beauty and draconic remains. From time to time members of Ah will fashion ornamental jewelry out of the bones of the dragons, but more often the remains sit undisturbed as their primary function of imprisoning such magnificent spirits is no longer relevant. 
