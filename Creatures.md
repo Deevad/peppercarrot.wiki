@@ -103,3 +103,10 @@
 * **Place**: Sea side.
 * **Descriptions**: A very big fish eating small island and every sea creatures.
 * **Episode**: ep10
+
+
+# Phanda
+* **Type**: Combination of Elephant and Badger
+* **Place**: Forests of Hereva (exact location unknown)
+* **Description**: The Phanda is a large furry creature with the face and trunk of an elephant and the body of a badger. It has horns along its back and is considered quite dangerous, especially to unwary travelers in the jungles and forests of Hereva.
+* **Episode**: ep17
