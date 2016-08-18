@@ -72,6 +72,10 @@ The land of the setting moons is also the final resting place for certain dragon
 
 ![The School of Hippiah Magic](http://www.peppercarrot.com/extras/wiki/place_hippiah-school.jpg)
 
-The School of Hippiah is a modest building outside of the village of Squirrel's End. It sits underneath a waterfall that is collected to bring water into the school. Next to the school is a stream where animals come to graze. The school is a "U" shaped set of buildings, with one building set aside as the kitchen area (no doubt to collect the tasty produce the school's students grow). The remaining buildings house classrooms where students learn the finer points of Hippiah magic. Some of the classes are held outdoors where students can practice their growth spells. 
+The School of Hippiah is a modest building outside of the village of Squirrel's End. The school is a "U" shaped set of buildings, with one building set aside as the kitchen area (no doubt to prepare the tasty produce the school's students grow). The remaining buildings house classrooms where students learn the finer points of Hippiah magic. 
+
+The school resides next to a stream fed by a waterfall just above the school. The stream powers a mill beside the school, which is used to crush and process grain for breads and cereals. The stream is a favorite drinking spot of several animals that graze along the banks. Atop the greenhouse is a large reservoir that collects and stores water used for drinking and baking, and also for watering plants in the greenhouse. Hippiah magic prefers buildings amongst the roots of trees and the oldest tower is built beneath the roots of a one such tree. Moss grows on the roof of the buildings.
 
 Students from all over Hereva can be found at the school, and the school is renowned for accepting most of the students who apply. A modest amount of magical aptitude is the only requirement for entry. Students are required to purchase Hippiah robes which can be had for relatively little Ko (there are stories of students getting robes in exchange for a few days worth of produce).
+
+Depending on the weather some of the classes are held outdoors where students can practice their growth spells. During inclement weather students can be found tending the greenhouses, learning cooking, or perfecting their spells.
