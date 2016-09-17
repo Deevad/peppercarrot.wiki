@@ -1,0 +1,3 @@
+## This page is a test page
+I'm just **testing** github bridge to mattermost.
+This has to be **deleted**.
