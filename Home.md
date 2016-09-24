@@ -1,4 +1,4 @@
-![Header cover image of Pepper&Carrot wiki](http://www.peppercarrot.com/extras/wiki/Peppercarrot-header_wiki.jpg)
+![Header cover image of Pepper&Carrot wiki](http://www.peppercarrot.com/data/wiki/medias/img/Peppercarrot-header_wiki.jpg)
 
 Welcome,
 

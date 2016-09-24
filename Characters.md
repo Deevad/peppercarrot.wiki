@@ -1,6 +1,6 @@
 # Pepper
 
-![Pepper](http://www.peppercarrot.com/extras/wiki/chara_pepper.jpg)
+![Pepper](http://www.peppercarrot.com/data/wiki/medias/img/chara_pepper.jpg)
 
 * **Age**: 14
 * **Place**: Her house, in the forest of Squirrel's End (a little farmer's village).
@@ -30,7 +30,7 @@ Being a witch of Chaosah is not particularly lucrative, and several times Pepper
 
 # Saffron
 
-![Saffron](http://www.peppercarrot.com/extras/wiki/chara_saffron.jpg)
+![Saffron](http://www.peppercarrot.com/data/wiki/medias/img/chara_saffron.jpg)
 
 * **Age**: 14
 * **Magic**: Magmah
@@ -49,7 +49,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 
 # Shichimi
 
-![Schichimi](http://www.peppercarrot.com/extras/wiki/chara_shichimi.jpg)
+![Schichimi](http://www.peppercarrot.com/data/wiki/medias/img/chara_shichimi.jpg)
 
 * **Age**: 14
 * **Magic**: Ah
@@ -66,7 +66,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 
 # Coriander
 
-![Coriander](http://www.peppercarrot.com/extras/wiki/chara_coriander.jpg)
+![Coriander](http://www.peppercarrot.com/data/wiki/medias/img/chara_coriander.jpg)
 
 * **Age**: 14
 * **Magic**: Zombiah
@@ -91,7 +91,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 
 # Thyme
 
-![Thyme](http://www.peppercarrot.com/extras/wiki/chara_thyme.jpg)
+![Thyme](http://www.peppercarrot.com/data/wiki/medias/img/chara_thyme.jpg)
 
 * **Age**: 116
 * **Magic**: **Chaosah**
@@ -102,7 +102,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 
 # Cayenne
 
-![Cayenne](http://www.peppercarrot.com/extras/wiki/chara_cayenne.jpg)
+![Cayenne](http://www.peppercarrot.com/data/wiki/medias/img/chara_cayenne.jpg)
 
 * **Age**: 56
 * **Magic**: **Chaosah**
@@ -113,7 +113,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 
 # Cumin
 
-![Cumin](http://www.peppercarrot.com/extras/wiki/chara_cumin.jpg)
+![Cumin](http://www.peppercarrot.com/data/wiki/medias/img/chara_cumin.jpg)
 
 * **Age**: 62
 * **Magic**: **Chaosah**
