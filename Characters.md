@@ -156,7 +156,7 @@ Cumin is only somewhat aware of her strained relationship with Thyme as her appr
 ![Mayot of Komona](http://www.peppercarrot.com/data/wiki/medias/img/chara_mayor.jpg)
 * **Age**: 48
 * **Episode**: ep06
-* **Description**: Mayor Branble, the current mayor of Komona, is the 70th mayor of Komona. His administration rose to prominence with his campaign promises to return Komona as the center of commerce and magical prowess to Komona. Part of this was in instituting an annual potion contest to pick out the brightest and best magical talent throughout Hereva. Unfortunately the results of the potion contest (ep06) caused great concern for the residents of Komona. Whether the potion contest will return (and whether Mayor Bramble will be re-elected) is still to be determined.
+* **Description**: Mayor Bramble, the current mayor of Komona, is the 70th mayor of Komona. His administration rose to prominence with his campaign promises to return Komona as the center of commerce and magical prowess to Komona. Part of this was in instituting an annual potion contest to pick out the brightest and best magical talent throughout Hereva. Unfortunately the results of the potion contest (ep06) caused great concern for the residents of Komona. Whether the potion contest will return (and whether Mayor Bramble will be re-elected) is still to be determined.
 
 # Prince Acren
 
