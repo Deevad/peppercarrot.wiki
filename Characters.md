@@ -4,9 +4,9 @@
 
 * **Age**: 14
 * **Place**: Her house, in the forest of Squirrel's End (a little farmer's village).
-* **Pet**: Carrot, a male ginger cat curious and always looking for fun and entertainment.
+* **Pet**: Carrot, a male ginger cat, curious and always looking for fun and entertainment.
 * **Hobby**: Studying magic law, an inner paradox between trying to understand the mysteries of Chaosah and accepting what's already there.
-* **Theme**: Particles, galaxies, black-holes, total-mess, deconstruction, emptiness, fulness, infinity, paradox.
+* **Theme**: Particles, galaxies, black-holes, total-mess, deconstruction, emptiness, fullness, infinity, paradox.
 * **Family**: Orphaned, educated in the Squirrel's End orphanage.
 * **Motivation**: Find respect, love and friends by being the best witch.
 * **Magic**: Magic of Pepper is **Chaosah**, the base magic of the chaos. She is the only living practitioner of it. Her tools: entropy, gravity, time paradox, space deformations. She has the fabric of the universe law in her hands. It's easier for her to make mini local big-bang and mini blackholes, or reverse time for a second than just opening a fire, or healing someone. She also can switch multiverses and dimensions. Summoning demons or creatures from other worlds is possible to her. Her potions are also made around this themes.
@@ -22,11 +22,11 @@ Summoning a Chaosahn black hole (book7, *Gravitational fields*) (ep12)
 
 **History**: 
 
-Pepper was raised in an orphanage at Squirrel's End. At an early age she showed an aptitude for magic and was enrolled in the Hippiah school of magic. While she excelled at magic she also excelled at driving her instructors batty with various traps, potions, and other hijinks. When her instructors insisted she make flowers grow she had a hard time concentrating on her spells to make them grow. For Pepper, it was literally like watching grass grow.
+Pepper was raised in an orphanage at Squirrel's End. At an early age, she showed an aptitude for magic and was enrolled in the Hippiah school of magic. While she excelled at magic, she also excelled at driving her instructors batty with various traps, potions, and other hijinks. When her instructors insisted she make flowers grow, she had a hard time concentrating on her spells to make them grow. For Pepper, it was literally like watching grass grow.
 
-In once instance Pepper was so frustrated with her classmates and teacher making fun of her inability to grow flowers that she let off a blast of Rea in frustration. This drew the attention of the remaining Chaosah witches who were in search of their new heir. Pepper was reluctant to go with the Chaosah Witches but she realized the Hippiah school was an imperfect fit. Her Hippiah instructors felt they had little choice but to let Pepper go as Pepper was not performing well as a Hippiah witch. They also did not want the Chaosah Witches around since the Chaosah witches had a reputation of bringing the ire of Ah with them. Since Pepper had very little money and no living relatives it only took a little prodding for the villagers to help erect Pepper a house in the forest of Squirrel's End. The alternative, they feared, would be for her to live in the village proper.
+In one instance, Pepper was so frustrated with her classmates and teacher making fun of her inability to grow flowers that she let off a blast of Rea in frustration. This drew the attention of the remaining Chaosah witches who were in search of their new heir. Pepper was reluctant to go with the Chaosah Witches, but she realized the Hippiah school was an imperfect fit. Her Hippiah instructors felt they had little choice but to let Pepper go, as Pepper was not performing well as a Hippiah witch. They also did not want the Chaosah Witches around, since the Chaosah witches had a reputation of bringing the ire of Ah with them. Since Pepper had very little money and no living relatives, it only took a little prodding for the villagers to help erect Pepper a house in the forest of Squirrel's End. The alternative, they feared, would be for her to live in the village proper.
 
-Being a witch of Chaosah is not particularly lucrative, and several times Pepper has not had enough Ko to afford even modest ingredients for her potions. It wasn't until the recent potion challenge (ep3) that Pepper had any kind of money, and had to augment her broom with additional potions and Rea for flight (Komonan wood brooms require much less Rea to fly, and fetch a hefty price). Even with her considerable skill there have been a few times where she's had to make in-flight adjustments.
+Being a witch of Chaosah is not particularly lucrative, and several times Pepper has not had enough Ko to afford even modest ingredients for her potions. It wasn't until the recent potion challenge (ep3) that Pepper had any kind of money, and had to augment her broom with additional potions and Rea for flight (Komonan wood brooms require much less Rea to fly, and fetch a hefty price). Even with her considerable skill, there have been a few times where she's had to make in-flight adjustments.
 
 # Carrot
 
@@ -59,7 +59,7 @@ Carrot is an orange striped tabby cat. He was alone around Squirrel's End lookin
 
 **History**:
 
-Saffron demonstrated an aptitude for magic at an early age. When she was 6 she managed to counterfeit a handful of Ko so closely that even the head of the mint could barely tell the difference. Rather than punish her (where she could become a formidable criminal) it was decided to put her into the advanced Magmah classes where she could perfect her craft. She learned quickly and realized she was pages ahead of her teachers. Rather than continue her formal education she instead used her talents to open "Saffron Witchcraft" located in the highest-rent district of Komona's markets. Her primary clientèle ranges from merchants looking to improve their wares and the alchemists of Zombiah researching materials. Saffron's business thrives; so much so that a steady queue of people form outside of her office looking for her advice. Even the Ko mint looked to her to see how best to improve the Ko coins so they were harder to counterfeit. She has risen to prominence as one of the youngest entrepreneurs of Komona.
+Saffron demonstrated an aptitude for magic at an early age. When she was 6, she managed to counterfeit a handful of Ko so closely that even the head of the mint could barely tell the difference. Rather than punish her (where she could become a formidable criminal), it was decided to put her into the advanced Magmah classes where she could perfect her craft. She learned quickly and realized she was pages ahead of her teachers. Rather than continue her formal education, she instead used her talents to open "Saffron Witchcraft" located in the highest-rent district of Komona's markets. Her primary clientèle ranges from merchants looking to improve their wares and the alchemists of Zombiah researching materials. Saffron's business thrives; so much so that a steady queue of people form outside of her office looking for her advice. Even the Ko mint looked to her to see how best to improve the Ko coins so they were harder to counterfeit. She has risen to prominence as one of the youngest entrepreneurs of Komona.
 
 # Shichimi
 
@@ -117,7 +117,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 
 Thyme is the current wise leader of the Chaosah Witches. She rules the remaining witches with her iron fist (even though it is somewhat arthritic). She tends to be calculating and sneaky and has been known to sneak off to a cave to look at "The Web". Her mind is sharp and she is always calculating for the best way to bring the defeated Chaosah back to their rightful and feared prominence over the other Herevan magical schools.
 
-Cumin is Thyme's apprentice, though Thyme feels more comfortable with Cayenne's council. Thyme frequently bosses Cumin around, sending her on errands and other quests with little regard for Cumin's safety or well-being. If she had her way she would make Cayenne her apprentice, but is unable to perform the unbinding and re-binding ritual required (as it requires another Chaosah witch to oversee the process; one that is not directly affected by the unbinding and re-binding). 
+Cumin is Thyme's apprentice, though Thyme feels more comfortable with Cayenne's council. Thyme frequently bosses Cumin around, sending her on errands and other quests with little regard for Cumin's safety or well-being. If she had her way, she would make Cayenne her apprentice, but is unable to perform the unbinding and re-binding ritual required (as it requires another Chaosah witch to oversee the process; one that is not directly affected by the unbinding and re-binding). 
 
 # Cayenne
 
@@ -131,7 +131,7 @@ Cumin is Thyme's apprentice, though Thyme feels more comfortable with Cayenne's 
 
 **History**:
 
-Cayenne is the most visible and foreboding of the Chaosah witches. She commands respect and is not one to take orders from anyone other than Thyme. During the Great War she was the most feared Chaosah witch, casting spells and causing devastation wherever she roamed. Little is known of her past which suits Cayenne just fine. Her life is dedicated to Chaosah and to protecting Thyme.
+Cayenne is the most visible and foreboding of the Chaosah witches. She commands respect and is not one to take orders from anyone other than Thyme. During the Great War, she was the most feared Chaosah witch, casting spells and causing devastation wherever she roamed. Little is known of her past, which suits Cayenne just fine. Her life is dedicated to Chaosah and to protecting Thyme.
 
 
 # Cumin
@@ -146,7 +146,7 @@ Cayenne is the most visible and foreboding of the Chaosah witches. She commands 
 
 **History**: 
 
-Cumin started off as an apprentice of Thyme. Despite being in her sixties and an accomplished witch she still suffers under the apprentice relationship; being bossed around almost instinctively by the older witch. Cumin's specialty is creating potions and teaches Pepper how to craft potent potions. Perhaps the reason Pepper creates potions over other means of incantation relates to how approachable Cumin is compared to the remaining witches of Chaosah.
+Cumin started off as an apprentice of Thyme. Despite being in her sixties and an accomplished witch, she still suffers under the apprentice relationship; being bossed around almost instinctively by the older witch. Cumin's specialty is creating potions and she teaches Pepper how to craft potent potions. Perhaps the reason Pepper creates potions over other means of incantation relates to how approachable Cumin is, compared to the other witches of Chaosah.
 
 Cumin is only somewhat aware of her strained relationship with Thyme as her apprentice. She became suspicious after an errand to Aquah where she nearly drowned in the attempt (Cumin complained that Thyme hadn't informed her that Aquah was so far under water, which Thyme said should have been obvious to even the dimmest of witches).
 
@@ -156,7 +156,7 @@ Cumin is only somewhat aware of her strained relationship with Thyme as her appr
 ![Mayot of Komona](http://www.peppercarrot.com/data/wiki/medias/img/chara_mayor.jpg)
 * **Age**: 48
 * **Episode**: ep06
-* **Description**: Mayor Bramble, the current mayor of Komona, is the 70th mayor of Komona. His administration rose to prominence with his campaign promises to return Komona as the center of commerce and magical prowess to Komona. Part of this was in instituting an annual potion contest to pick out the brightest and best magical talent throughout Hereva. Unfortunately the results of the potion contest (ep06) caused great concern for the residents of Komona. Whether the potion contest will return (and whether Mayor Bramble will be re-elected) is still to be determined.
+* **Description**: Mayor Bramble, the current mayor of Komona, is the 70th mayor of Komona. His administration rose to prominence with his campaign promises to return Komona as the center of commerce and magical prowess to Komona. Part of this was to institute an annual potion contest to pick out the brightest and best magical talent throughout Hereva. Unfortunately, the results of the potion contest (ep06) caused great concern for the residents of Komona. Whether the potion contest will return (and whether Mayor Bramble will be re-elected) is still to be determined.
 
 # Prince Acren
 
@@ -168,4 +168,4 @@ Cumin is only somewhat aware of her strained relationship with Thyme as her appr
 ![The Sage](http://www.peppercarrot.com/data/wiki/medias/img/chara_sage.jpg)
 * **Age**: Unknown
 * **Episode**: ep16
-* **Description**: The Sage is the great and wise teacher of Hereva. Located in the hot springs of Hereva The Sage dispenses wisdom to those who seek it. He sits in the hot springs, and speaks his wisdom to anyone who will hear. Those who understand the message of The Sage (and have the ability to stay in the water long enough without pruning) can truly say they have received his wisdom. Many who made the trek to see The Sage report the only wisdom they received was sounds of contentment and a promise that he will teach them when he gets out of the bath. Few have seen The Sage outside of his bath, and fewer still speak openly of his wisdom. As a result The Sage spends most of his time alone in the bath sighing with contentment; his wisdom unheard and unheeded.
+* **Description**: The Sage is the great and wise teacher of Hereva. Located in the hot springs of Hereva, The Sage dispenses wisdom to those who seek it. He sits in the hot springs, and speaks his wisdom to anyone who will hear. Those who understand the message of The Sage (and have the ability to stay in the water long enough without pruning), can truly say they have received his wisdom. Many who made the trek to see The Sage report the only wisdom they received was sounds of contentment and a promise that he will teach them when he gets out of the bath. Few have seen The Sage outside of his bath, and fewer still speak openly of his wisdom. As a result, The Sage spends most of his time alone in the bath sighing with contentment; his wisdom unheard and unheeded.
