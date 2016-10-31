@@ -10,7 +10,7 @@
 
 * **Type**: Magical birds.
 * **Place**: Valley of volcanos
-* **Descriptions**: Large birds with long feather on the top of the head. They are made of magma and fire, they shine. Female can have around three eggs, and look like the male.
+* **Descriptions**: Large birds with long feather on the top of the head. They are made of magma and fire, they shine. Females can have around three eggs, and look like the male.
 * **Episode**: ep03
 
 
@@ -18,7 +18,7 @@
 
 * **Type**: Dragon, female.
 * **Place**: Sky over Squirrel's End forest
-* **Descriptions**: Very large dragon looking like a cows, chews trees all day long.
+* **Descriptions**: Very large dragon looking like a cow, chews trees all day long.
 * **Episode**: ep03
 
 
@@ -26,7 +26,7 @@
 
 * **Type**: Owl, female.
 * **Place**: Squirrel's End forest
-* **Descriptions**: A lasy owl able to practise fishing to hunt mices with a part of cheese.
+* **Descriptions**: A lazy owl able to practice fishing to hunt mice with a piece of cheese.
 * **Episode**: ep04
 
 
@@ -48,7 +48,7 @@
 
 # Oversized-posh-zombie-canary
 
-* **Type**: canary, female.
+* **Type**: Canary, female.
 * **Descriptions**: A big monster, result of too many potions on a dead canary after the potion challenge.
 * **Episode**: ep06
 
@@ -56,72 +56,72 @@
 # Hornük
 
 * **Type**: Demon of Chaosah, male.
-* **Place**: Dimension Chaosah, can be summoned for a short time in Hereva's main reality.
-* **Descriptions**: A mid-sized hairy green demon with horns and claws. He likes cupcakes.
+* **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
+* **Descriptions**: A mid-sized, green-haired demon with horns and claws. He likes cupcakes.
 * **Episode**: ep08
 
 
 # Eyeük
 
 * **Type**: Demon of Chaosah, male.
-* **Place**: Dimension Chaosah, can be summoned for a short time in Hereva's main reality.
-* **Descriptions**: A mid-sized hairy red demon with four eyes and big muscles. He leads the midsized demons and has a trident weapon in hand.
+* **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
+* **Descriptions**: A mid-sized, red-haired demon with four eyes and big muscles. He leads the mid-sized demons and has a trident weapon in hand.
 * **Episode**: ep08
 
 
 # Spidük
 
 * **Type**: Demon of Chaosah, female.
-* **Place**: Dimension Chaosah, can be summoned for a short time in Hereva's main reality.
-* **Descriptions**: A mid-sized spider purple demon. She likes tea.
+* **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
+* **Descriptions**: A mid-sized, purple spider demon. She likes tea.
 * **Episode**: ep08
 
 
 # Old-Sylvan
 * **Type**: Magical tree, male.
 * **Place**: Squirrel's End.
-* **Descriptions**: Part of the security system of Pepper, Old-Sylvan capture with his lianes. A small squirel live in his mouth.
+* **Descriptions**: Being a part of Pepper's security system, Old-Sylvan captures intruders with his lianas. A little squirrel lives in his mouth.
 * **Episode**: ep09
 
 
 # Theorem-the-Golem
 * **Type**: Golem, male.
 * **Place**: Moutain behind Squirrel's End.
-* **Descriptions**: Part of the security system of Pepper, he live with pigeons.
+* **Descriptions**: Part of Pepper's security system, he lives with pigeons.
 * **Episode**: ep09
 
 
 # Dragonmoose
 * **Type**: Dragon, male.
 * **Place**: Clouds, on the top of moutains behind Squirrel's End.
-* **Descriptions**: A big hairy dragon with friendly moose head. Female can have three colored egg ( from pastel blue to yellow ).
+* **Descriptions**: A big, hairy dragon with a friendly moose head. Females can have three colored eggs (from pastel blue to yellow).
 * **Episode**: ep09
 
 
 # Bigfish
 * **Type**: Fish, male.
 * **Place**: Sea side.
-* **Descriptions**: A very big fish eating small island and every sea creatures.
+* **Descriptions**: A very big fish which can eat small islands and all kinds of sea creatures.
 * **Episode**: ep10
 
 # Phanda
 * **Type**: Combination of Elephant and Badger
 * **Place**: Forests of Hereva (exact location unknown)
-* **Description**: The Phanda is a large furry creature with the face and trunk of an elephant and the body of a badger. It has horns along its back and is considered quite dangerous, especially to unwary travelers in the jungles and forests of Hereva.
+* **Description**: The Phanda is a large, furry creature with the face and trunk of an elephant and the body of a badger. It has horns along its back and is considered quite dangerous, especially to unwary travelers in the jungles and forests of Hereva.
 * **Episode**: ep17
 
 # Dragons of Hereva
 
-Dragons have roamed the lands of Hereva as long as memory. They spend their days near their respective lairs. They are capricious beings, with their own desires and agendas. They regard humans as curiosities, and are fascinated that beings with such short lifespans are constantly inquiring about events they can't possibly know.
+Dragons have roamed the lands of Hereva for as long as memory could recall. They spend their days near their respective lairs. They are capricious beings, with their own desires and agendas. They regard humans as curiosities, and are fascinated that beings with such short lifespans are constantly inquiring about events they can't possibly know.
 
 There is a myth that the sun of Hereva is comprised of two dragons fighting a continual battle and launching great bursts of flame at each other. Most dragons do not speak of this, and will quickly change the subject should it come up.
 
-Near the end of a dragon's life they will head toward the three setting moons, near the temples of Ah. There they spend the rest of their days in quiet and contemplation. The members of Ah are respectful and do not disturb the dragons unless a dragon initiates conversation. To disturb a dragon in these final days is considered anathema, and carries stiff punishments.
+Near the end of a dragon's life, they will head toward the three setting moons, near the temples of Ah. There they spend the rest of their days in quiet and contemplation. The members of Ah are respectful and do not disturb the dragons, unless a dragon initiates conversation. To disturb a dragon in these final days is considered anathema, and carries stiff punishments.
 
 There is a type of dragon known as the Petite Dragon that has been known to be around members of Ah. Whether these can be considered "true" dragons or another species on Hereva has yet to be determined. After a number of years the members of Ah release these Petite Dragons into the wild, never to see them again. It is difficult to keep track of dragons in the wild as magical tagging never seems to stick on them for long. Some believe the dragons seen with members of Ah are actually young dragons, and the reason they return to the land of the setting moons is because that is their home. Whatever the case, the dragons and members of Ah will not elaborate on their relationship.
 
 ## Dragons and Hereva's pre-history
-The Dragons of Hereva have lived in the land of Hereva long before human recollection. It wasn't until The Great Tree of Komona that the dragons took notice of the humans in Hereva. Whether that was because the humans didn't arrive until The Great Tree of Komona appeared is something the Komonan scholars wrestle to resolve. Many conversations with the dragons prove inconsistent at best and obfuscated at worst. One theory is that the dragons simply did not pay any attention to the humans until they weilded magic, much in the same way that humans don't pay attention to the ants until they start building superstructures in their back yard. Another theory is the dragons purposefully obfuscate human history, answering in riddles and conflicting details in the hopes of keeping humans away from some hidden lore. 
+The Dragons of Hereva have lived in the land of Hereva long before human recollection. It wasn't until The Great Tree of Komona that the dragons took notice of the humans in Hereva. Whether that was because the humans didn't arrive until The Great Tree of Komona appeared is something the Komonan scholars wrestle to resolve. Many conversations with the dragons prove inconsistent at best and obfuscated at worst. One theory is that the dragons simply did not pay any attention to the humans until they wielded magic, much in the same way that humans don't pay attention to the ants until they start building superstructures in their back yard. Another theory is the dragons purposefully obfuscate human history, answering in riddles and conflicting details in the hopes of keeping humans away from some hidden lore. 
 
 
 ## Red Dragon (Fire Dragon)
