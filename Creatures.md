@@ -34,7 +34,7 @@
 
 * **Type**: ants, neutral.
 * **Place**: Squirrel's End, around the house of Pepper
-* **Descriptions**: A group of genius ants, affected by the Potion of Genius.
+* **Descriptions**: A group of genius ants, affected by Pepper's Potion of Genius that she assumed had failed (ep4). Their progression drew Pepper's attention when they launched their first space-borne mission in her garden (ep19).
 * **Episode**: ep04
 
 
@@ -51,30 +51,6 @@
 * **Type**: Canary, female.
 * **Descriptions**: A big monster, result of too many potions on a dead canary after the potion challenge.
 * **Episode**: ep06
-
-
-# Hornük
-
-* **Type**: Demon of Chaosah, male.
-* **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
-* **Descriptions**: A mid-sized, green-haired demon with horns and claws. He likes cupcakes.
-* **Episode**: ep08
-
-
-# Eyeük
-
-* **Type**: Demon of Chaosah, male.
-* **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
-* **Descriptions**: A mid-sized, red-haired demon with four eyes and big muscles. He leads the mid-sized demons and has a trident weapon in hand.
-* **Episode**: ep08
-
-
-# Spidük
-
-* **Type**: Demon of Chaosah, female.
-* **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
-* **Descriptions**: A mid-sized, purple spider demon. She likes tea.
-* **Episode**: ep08
 
 
 # Old-Sylvan
@@ -109,6 +85,32 @@
 * **Place**: Forests of Hereva (exact location unknown)
 * **Description**: The Phanda is a large, furry creature with the face and trunk of an elephant and the body of a badger. It has horns along its back and is considered quite dangerous, especially to unwary travelers in the jungles and forests of Hereva.
 * **Episode**: ep17
+
+# Demons of Chaosah
+
+## Hornük
+
+* **Type**: Demon of Chaosah, male.
+* **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
+* **Descriptions**: A mid-sized, green-haired demon with horns and claws. He likes cupcakes.
+* **Episode**: ep08
+
+
+## Eyeük
+
+* **Type**: Demon of Chaosah, male.
+* **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
+* **Descriptions**: A mid-sized, red-haired demon with four eyes and big muscles. He leads the mid-sized demons and has a trident weapon in hand.
+* **Episode**: ep08
+
+
+## Spidük
+
+* **Type**: Demon of Chaosah, female.
+* **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
+* **Descriptions**: A mid-sized, purple spider demon. She likes tea.
+* **Episode**: ep08
+
 
 # Dragons of Hereva
 
