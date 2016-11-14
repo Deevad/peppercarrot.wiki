@@ -15,7 +15,7 @@ Pepper and her cat Carrot live in a house overlooking the forest near the villag
 
 Little is known if there are other folks living in the house but Cayenne, Cumin and Thyme (the remaining witches of Chaosah) tutor Pepper at her home, working to bring her up as a "True Witch of Chaosah".
 
-Flora and fauna around Pepper's house tend to exhibit strange behaviors. At one point the ants near her house were able to understand the whole of mathematics as the result of a potion tossed from Pepper's house. Whether they were able to do anything with that knowledge is unclear, although there is evidence they are attempting to develop a Space Program.
+Flora and fauna around Pepper's house tend to exhibit strange behaviors. At one point the ants near her house were able to understand the whole of mathematics as the result of a potion tossed from Pepper's house. Whether they were able to do anything with that knowledge is unclear, although there is evidence of a Space Program.
 
 ## Squirrel's End
 "Squirrel's End" is a large, mostly poor village. Squirrel's End has a population of around 2,000 
