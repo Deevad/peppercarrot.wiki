@@ -138,7 +138,7 @@ Mango is a black cockerel that is often seen with Coriander.
 * **Age**: 116
 * **Magic**: **Chaosah**
 * **Description**: The small and wise leader of the Chaosah witches.
-* **Episode**: ep11, ep14, ep15, ep16, ep17, ep18
+* **Episode**: ep11, ep14, ep15, ep16, ep17, ep18, ep19
 * **Known potion/Spell**: She transform herself into the Prince Acren (ep11)
 
 **History**: 
@@ -154,7 +154,7 @@ Cumin is Thyme's apprentice, though Thyme feels more comfortable with Cayenne's 
 * **Age**: 56
 * **Magic**: **Chaosah**
 * **Description**: The tall, thin and rigid witch of Chaosah. Spell teacher for Pepper.
-* **Episode**: ep11, ep12, ep14, ep16, ep17, ep18
+* **Episode**: ep11, ep12, ep14, ep16, ep17, ep18, ep19
 * **Known potion/Spell**: Throwing fire with her eyes (ep11), Spell cancellation (ep12)
 
 **History**:
@@ -169,7 +169,7 @@ Cayenne is the most visible and foreboding of the Chaosah witches. She commands 
 * **Age**: 62
 * **Magic**: **Chaosah**
 * **Description**: A bon-vivant witch of Chaosah. Teacher of potions and potion ingredients for Pepper.
-* **Episode**: ep11, ep14, ep17, ep18
+* **Episode**: ep11, ep14, ep17, ep18, ep19
 * **Known potion/Spell**: Transformation into a bat (ep11, ep18)
 
 **History**: 
