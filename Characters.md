@@ -4,7 +4,7 @@
 
 * **Age**: 14
 * **Place**: Her house, in the forest of Squirrel's End (a little farmer's village).
-* **Pet**: Carrot, a male ginger cat, curious and always looking for fun and entertainment.
+* **Familiar**: Carrot, a male ginger cat, curious and always looking for fun and entertainment.
 * **Hobby**: Studying magic law, an inner paradox between trying to understand the mysteries of Chaosah and accepting what's already there.
 * **Theme**: Particles, galaxies, black-holes, total-mess, deconstruction, emptiness, fullness, infinity, paradox.
 * **Family**: Orphaned, educated in the Squirrel's End orphanage.
@@ -49,7 +49,7 @@ Carrot is an orange striped tabby cat. He was alone around Squirrel's End lookin
 * **Age**: 14
 * **Magic**: Magmah
 * **Place**: Komona, the magic floating tree city, a place of markets and rich people.
-* **Pet**: Truffel, a white angora cat.
+* **Familiar**: Truffel, a white angora cat.
 * **Hobby**: Working to be more rich and famous.
 * **Theme**: Urban, metal, gems, forge, glass, mirrors, shining, rocks, caves.
 * **Family**: Orphaned, educated in the Komona orphanage.
@@ -61,14 +61,24 @@ Carrot is an orange striped tabby cat. He was alone around Squirrel's End lookin
 
 Saffron demonstrated an aptitude for magic at an early age. When she was 6, she managed to counterfeit a handful of Ko so closely that even the head of the mint could barely tell the difference. Rather than punish her (where she could become a formidable criminal), it was decided to put her into the advanced Magmah classes where she could perfect her craft. She learned quickly and realized she was pages ahead of her teachers. Rather than continue her formal education, she instead used her talents to open "Saffron Witchcraft" located in the highest-rent district of Komona's markets. Her primary clientèle ranges from merchants looking to improve their wares and the alchemists of Zombiah researching materials. Saffron's business thrives; so much so that a steady queue of people form outside of her office looking for her advice. Even the Ko mint looked to her to see how best to improve the Ko coins so they were harder to counterfeit. She has risen to prominence as one of the youngest entrepreneurs of Komona.
 
+# Truffel
+
+* **Age**: Unknown
+* **Magic**: Unknown
+* **Place**: Komona, with Saffron
+* **Hobby**: Sleeping, grooming
+* **Motivations**: Sleeping, playing with Carrot when he comes to visit
+
+Truffel is a female white angora cat. She lives with Saffron in Komona and travels with her wherever Saffron goes. She has been seen playing with Carrot whenever Pepper and Carrot come to visit Saffron.
+
 # Shichimi
 
 ![Schichimi](http://www.peppercarrot.com/data/wiki/medias/img/chara_shichimi.jpg)
 
 * **Age**: 14
 * **Magic**: Ah
-* **Place**: Land of the Setting Moon, nomadic lifestyle in this territory.
-* **Pet**: Yuzu, a young two tailed magical fox (kitsune).
+* **Place**: Land of the Setting Moon; living a nomadic lifestyle in this territory.
+* **Familiar**: Yuzu, a young two tailed magical fox (kitsune).
 * **Hobby**: Observing life around, being aware of her role within life.
 * **Theme**: Other worlds, mystic, ghost, life, regeneration, grow, energy.
 * **Motivations**: To live a quiet life and die in peace, guided by the unknowable winds.
@@ -77,6 +87,15 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6, she 
 * **Episode**: ep06, ep09, ep13, ep17
 * **Known potion/Spell**: Potion of Giant Monster (ep06)
 
+# Yuzu
+
+* **Age**: Unknown
+* **Magic**: Unknown
+* **Place**: Beside Shichimi as she travels throughout Hereva
+* **Hobby**: Sleeping, grooming
+* **Motivations**: Loyalty to Shichimi and fiercely protecting her should she be in danger.
+
+Yuzu is a two-tailed orange fox (kitsune) that travels beside Shichimi.
 
 # Coriander
 
@@ -85,7 +104,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6, she 
 * **Age**: 14
 * **Magic**: Zombiah
 * **Place**: Qualicity, an industrial city from the Technologist Union.
-* **Pet**: Mango, a black cockerel. He secretly wants to rule the world.
+* **Familiar**: Mango, a black cockerel.
 * **Hobby**: Geek who enjoys bringing life to non-living beings.
 * **Theme**: Industry, voodoo, necromancy (reanimation of non-living beings), robotics, maker.
 * **Family**: Princess of Qualicity. Spoiled heavily by her father, the king.
@@ -93,6 +112,15 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6, she 
 * **Episode**: ep06, ep09, ep13
 * **Known potion/Spell**: Potion of Zombification (ep06)
 
+# Mango
+
+* **Age**: Unknown
+* **Magic**: Unknown
+* **Place**: Qualicity; next to Coriander
+* **Hobby**: Unknown
+* **Motivations**: Secretly desires to rule the world, but as of yet has not made concrete plans on how to achieve this.
+
+Mango is a black cockerel that is often seen with Coriander. 
 
 # Fairies
 
