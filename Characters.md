@@ -40,7 +40,7 @@ Being a witch of Chaosah is not particularly lucrative, and several times Pepper
 
 **History**
 
-Carrot is an orange striped tabby cat. He was alone around Squirrel's End looking for food when he spied Pepper having trouble with her Hippiah lessons (ep18). He hid amongst the carrots in a food storage room, which prompted Pepper to name him "Carrot". He is Pepper's constant companion (and occasional potion-tester).
+Carrot is a male orange striped tabby cat. He was alone around Squirrel's End looking for food when he spied Pepper having trouble with her Hippiah lessons (ep18). He hid amongst the carrots in a food storage room, which prompted Pepper to name him "Carrot". He is Pepper's constant companion (and occasional potion-tester).
 
 # Saffron
 
