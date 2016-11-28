@@ -63,6 +63,8 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6, she 
 
 # Truffel
 
+![Truffel](http://www.peppercarrot.com/data/wiki/medias/img/chara_truffel.jpg)
+
 * **Age**: Unknown
 * **Magic**: Unknown
 * **Place**: Komona, with Saffron
@@ -89,6 +91,8 @@ Truffel is a female white angora cat. She lives with Saffron in Komona and trave
 
 # Yuzu
 
+![Yuzu](http://www.peppercarrot.com/data/wiki/medias/img/chara_yuzu.jpg)
+
 * **Age**: Unknown
 * **Magic**: Unknown
 * **Place**: Beside Shichimi as she travels throughout Hereva
@@ -113,6 +117,8 @@ Yuzu is a two-tailed orange fox (kitsune) that travels beside Shichimi.
 * **Known potion/Spell**: Potion of Zombification (ep06)
 
 # Mango
+
+![Mango](http://www.peppercarrot.com/data/wiki/medias/img/chara_mango.jpg)
 
 * **Age**: Unknown
 * **Magic**: Unknown
