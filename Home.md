@@ -16,8 +16,9 @@ This wiki contains information to learn about **Hereva**, the open-world of Pepp
 
 ## License
 
-Authors of all editions or contributions to this project accept to release their work under the license: [Creative Commons Attribution 4.0 International , CC-By ](https://creativecommons.org/licenses/by/4.0/). All resources here (images/sounds/videos) are under the same license.
-
-**Contributors/Attributions:** Craig Maloney, Willem Sonke, Moini, Hali, Cgand, Alex Gryson, David Revoy.
-
-![CC-By license image](https://i.creativecommons.org/l/by/3.0/88x31.png)
+Authors of all editions or contributions to this project accept to release their work under the license:  
+[Creative Commons Attribution 4.0 International , CC-By ](https://creativecommons.org/licenses/by/4.0/).
+  
+All resources here (images/sounds/videos) are under the same license.  
+Attributions can be found on the footer of the page, or on the ```_Footer.md``` page.  
+Add your name to ```_Footer.md``` to get credited on all the page of the wiki! 
