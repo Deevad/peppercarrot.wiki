@@ -1,8 +1,8 @@
 **Credits:**
 
-**Hereva universe:** created by David Revoy with contributions of Craig Maloney.  
+**Hereva universe:** created by David Revoy, with contributions by Craig Maloney.  
 **Corrections:** Willem Sonke, Moini, Hali, Cgand and Alex Gryson.   
-**Artworks:** David Revoy.  
+**Artwork:** David Revoy.  
 
 
 ![CC-By license image](https://i.creativecommons.org/l/by/3.0/88x31.png)  
