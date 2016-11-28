@@ -194,6 +194,8 @@ Cumin is only somewhat aware of her strained relationship with Thyme as her appr
 
 # Prince Acren
 
+![Prince Acren](http://www.peppercarrot.com/data/wiki/medias/img/chara_acren.jpg)
+
 * **Age**: 14
 * **Episode**: ep11 (not him, but his appearance)
 * **Description**: Prince, and as-yet-uncrowned king of Acren. Orphaned after the death of his parents, The King and Queen of Acren (ep11).
