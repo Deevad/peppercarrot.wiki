@@ -9,7 +9,7 @@
 * **Theme**: Particles, galaxies, black-holes, total-mess, deconstruction, emptiness, fullness, infinity, paradox.
 * **Family**: Orphaned, educated in the Squirrel's End orphanage.
 * **Motivation**: Find respect, love and friends by being the best witch.
-* **Magic**: Magic of Pepper is **Chaosah**, the base magic of the chaos. Her tools: entropy, gravity, time paradox, space deformations. She has the fabric of the universe law in her hands. It's easier for her to make mini local big-bang and mini blackholes, or reverse time for a second than just opening a fire, or healing someone. She also can switch multiverses and dimensions. Summoning demons or creatures from other worlds is possible to her. Her potions are also made around this themes.
+* **Magic**: Pepper practices **Chaosah** magic, the base magic of the chaos. She is the sole living member of Chaosah (The other Chaosah witches were re-animated by Zombiah after their deaths in The Great War). Her tools: entropy, gravity, time paradox, space deformations. She has the fabric of the universe law in her hands. It's easier for her to make mini local big-bang and mini black holes, or reverse time for a second than just opening a fire, or healing someone. She also can switch multiverses and dimensions. Summoning demons or creatures from other worlds is possible to her. Her potions are also made around this themes.
 * **Known potion/Spell**: Potion of Flight (ep01),
 Potion of growing/shrinking size for her and Carrot (ep05),
 Summoning three demons of Chaosah (book1, *Incantations for Demons of Chaosah*) (ep08),
