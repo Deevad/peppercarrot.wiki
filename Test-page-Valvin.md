@@ -1,1 +1,0 @@
-this is a test for github intergration in mattermost with compare link instead of the link of the page
