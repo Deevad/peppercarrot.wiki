@@ -1,4 +1,1 @@
-ceci est une page de test
-test
-
-encore un test
+this is a test for github intergration in mattermost with compare link instead of the link of the page
