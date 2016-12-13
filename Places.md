@@ -14,6 +14,8 @@ Many legends have sprung up about the formation of Hereva. Some claim it formed 
 
 Hereva has many different creatures roaming through the various lands. Dragons are the oldest of these creatures, and predate the known history of Hereva. Many various creatures roam Hereva, and many more are being discovered after the magical explosion from the Great Tree of Komona ripped apart the magical fabric of Hereva.
 
+Bergamot's Teapot is in an orbit opposite the three moons of Hereva. It was named after Bergamot the Wise, who first postulated the existence of the teapot.  Over time the teapot has been seen by many who carefully scan the skies of Hereva, just as the three moons of Hereva begin their ascent. Some call the teapot a refraction of the three moons or a clever illusion. Still others believe it is a hoax. But those who look carefully and believe can spot the teapot with little difficulty.
+
 # Pepper's House
 
 ![Pepper's house](http://www.peppercarrot.com/data/wiki/medias/img/place_pepper-s-house.jpg)
