@@ -74,6 +74,10 @@ At the end of the war when Ah destroyed Chaosah it was Zombiah who brought back 
 
 Hippiah is at the middle-top of the triangle, and it's the central sub-school of 'Evolutions'. It's the house of **plants, creatures, insects** (yes, even mosquitoes) and **all living things**. Hippiah is one of the most highly regarded schools of Evolution magic, as it is the school most willing to share its knowledge. Hippiah documents farming, gardening and fertility in great depth, serving as a guide for most of the farmers of Hereva. During the great crisis the school realized it could not conscientiously keep its secrets and began spreading its knowledge throughout Hereva. While farmers know a bit of Hippiah magic the difference between a Hippiah adept and a mere practitioner is staggering. Few outside the Hippiah schools have seen the full extent of Hippiah magic, though there are stories of vegetables and grain that are so tasty as to make even the schools of Magmah weep with joy. Because it is so ubiquitous Hippiah is considered one of the more popular secondary magical choices.
 
+### Hippiah and The Great War
+
+Hippiah did not play an active role in The Great War. Their role was more in trying to heal up the land, and provide food to those areas blighted by the destruction. Their work continues today.
+
 ### Hippiah is:
 
 * "... not a magic for making weedkillers" (ep18)
@@ -86,6 +90,8 @@ Ah is at the top-left of the triangle, and it's the last sub-school of 'Evolutio
 Occasionally adepts of Ah leave markings on their journey for the others to find. What these markings say is still a mystery but those who attempt to deface the markings have regretted their careless decision.
 
 Ah is primarily located in the land of the setting moons, which not only refers to the location where the moons of Hereva set, but also the dragons who find comfort in their last days. Ah and the dragons live peacefully together; the dragons finding comfort in a spiritual place, and Ah in guiding the spirits of the dragons to the heavens.
+
+### Ah and The Great War
 
 Ah was responsible for the destruction of Chaosah during the great war. What ended the war almost ended Hereva itself, and Ah realized without Chaosah the world of Hereva would suffer a magical imbalance that would drain Hereva of magic itself. They enlisted a chastened Zombiah to resurrect the viable members of Chaosah, and keep a close eye on Chaosah an their attempts at securing an heir. Using Zombiah again to resurrect Chaosah will never happen again if Ah has any say in it.
 
