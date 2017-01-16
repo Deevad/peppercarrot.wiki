@@ -104,16 +104,18 @@ Ah was responsible for the destruction of Chaosah during the great war. What end
 
 Pepper and Carrot inhabit the magical land of Hereva. Hereva was born from the magical forces known as "Chaos & Evolutions". "Chaos & Evolutions" (as they are known) exist within the cosmos and Hereva formed when the magic elements of the cosmos evolved from the chaos. Herava's magical nature permeates it so thoroughly that any practitioner of magic will have little difficulty in finding the resources to manipulate some form of magic. Magic is not without discipline though, and practitioners of magic must undergo specialized training in order to properly channel the magical energies within the world. 
 
-Magic in Hereva is unlike our concepts of Ki, Mana or Chi. Because magic formed the universe it is called "Rea", which is an abbreviation of "Reality".  Rea is quantifiable in units, and each unit can be used to create spells, mix potions, or summon monsters. Rea can be quite costly to procure but it can be harnessed by the following methods:
+Magic in Hereva is unlike our concepts of Qi and Mana. Because magic formed the universe it is called "Rea", which is an abbreviation of "Reality". Rea can be loosely thought of as collecting the by-products of a task. By concentrating on making a potion for a loved one the practitioner can harness some of the Rea used in creating the potion. Conversely if there is no attachment, or if the practitioner is careless then the Rea is lost and the Rea must be obtained via other means. 
+
+Rea can be harnessed by the following methods:
 
 - The process of summoning
 - The time or duration while making something
 - Attention, Dedication, or Care
 - Emotional engagement
 
-Rea can be loosely thought of as collecting the by-products of a task. By concentrating on making a potion for a loved one the practitioner can harness some of the Rea used in creating the potion. Conversely if there is no attachment, or if the practitioner is careless then the Rea is lost and the Rea must be obtained via other more costly means. 
-
 Rea is used for all aspects of life on Hereva. Farmers in the village of Squirrel's End use Rea to grow healthier crops (and tastier crops, as the locals will attest). They also use Rea to ward off the denizens of the forest (which also attest to the tastiness of the crops in Squirrel's End). Witches of Hereva find the use of Rea for mere "chores" beneath them, and reserve their Rea use for more important matters.
+
+Most practitioners don't actively monitor their Rea usage. They can sense when they are nearing depletion and can seek out ways to regenerate or obtain Rea as needed. How much Rea a person can maintain / channel varies greatly. Some folks are able to charge up luminous levels of Rea. A few witches are skilled in channeling and manipulating Rea without the need to build up reserves. Such channeling can be dangerous though. While it is difficult to get too much Rea it is possible certain spells can consume all of the Rea from the caster and the surrounding area. Such spells can lead to disastrous results.
 
 Training in one of the schools of magic allows for more controlled and focused use of Rea. Without this training Rea becomes more of a "guided intention" rather than a direct command of Rea. By careful study, focus, and desire one can learn to harness Rea to conform to their will. As the Herevans learned how to control Rea they quickly realized this power could cause havoc if not properly taught, and formed the schools of magic to properly teach the various ways of harnessing Rea. They perfected their craft via trial and error, and compiled that information into spellbooks and potion recipes. Some schools became more secretive about their methods for controlling Rea, while others remained open to all students (mostly from necessity, but some because of the charters of their founding members). Most of the people of Hereva know a little bit of the schools of magic they were exposed to (for instance the farmers of Hereva know a diluted form of Hippiah magic passed on from one generation to the next) but there is a huge difference between mimicking the magic of a school and knowing all of their secret knowledge.
 
