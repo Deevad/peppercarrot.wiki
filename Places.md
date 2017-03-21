@@ -18,7 +18,7 @@ Bergamot's Teapot is in an orbit opposite the three moons of Hereva. It was name
 
 # Pepper's House
 
-![Pepper's house](http://www.peppercarrot.com/data/wiki/medias/img/place_pepper-s-house.jpg)
+![Pepper's house](https://www.peppercarrot.com/data/wiki/medias/img/place_pepper-s-house.jpg)
 
 Pepper and her cat Carrot live in a house overlooking the forest near the village of "Squirrel's End".  The house is a strange combination, fusing one of the trees of the forest with conventional building materials. It is unclear whether Pepper's house is magically entwined with a tree or if the tree grew around her house. Perhaps both, as the tree continues to grow into the house. Outside of the house is a mailbox with the number "33" on it, and a sign: "WARNING - WITCH PROPERTY". It's doubtful anyone has ever read or would ever heed this sign as Pepper set countless traps in the forest surrounding her house. The traps are effective, and have kept the dangers of the forest and the idly curious from disturbing Pepper and her work. Sometimes she remembers to release those caught in her traps, but even invited guests have a tendency to fall victim when Pepper forgets to deactivate the traps.
 
@@ -34,7 +34,7 @@ _Translations: [en] Squirrel's End, [fr] Bout-un-Cureuil, [hu] Mókuslak, [it] S
 
 # Komona
 
-![Komona](http://www.peppercarrot.com/data/wiki/medias/img/place_komona.jpg)
+![Komona](https://www.peppercarrot.com/data/wiki/medias/img/place_komona.jpg)
 
 The flying city of Komona is city built around the base of The Great Tree of Komona. The tree's rounded branches give shade over most of the city. Despite its open appearance Komona is well protected, and all of the traffic flowing in and out of the city must pass through the gate of Komona under the watchful eye of the Komonan Guard. Komona's residents are primarily rich and upper-class, and property on Komona is expensive by Hereva standards. Because Komona floats above the realms of King Acren it isn't subject to King Acren's taxation (though whether Komona is still under his rule depends on who you ask. Komonans feel since their city does not touch his lands they too are outside of his rule. King Acren differs, but without more resources he is unable to force the Komonans to think otherwise). Most Komonans enjoy plenty of leisure activities in their floating metropolis, and many flying boats travel to Komona for commercial trade and other and tourist attractions. There is also the occasional market where travellers from all over Hereva come to purchase magical effects and wood from The Great Tree. Occasionally Komona opens its city gates for events, most notably the first (and last, if the city council has a say in the matter) "Potion Challenge".
 
@@ -59,7 +59,7 @@ When Ah destroyed Chaosah The Great Tree shuddered from the release of Rea, and 
 
 # Qualicity
 
-![Qualicity](http://www.peppercarrot.com/data/wiki/medias/img/place_qualicity.jpg)
+![Qualicity](https://www.peppercarrot.com/data/wiki/medias/img/place_qualicity.jpg)
 
 Qualicity is a large industrial city lost in the middle of a large desert within the Technologist-Union. Qualicity is most known for manufacturing a variety of objects. Many mechanical gizmos find their way into Hereva from Qualicity, though certain areas of Hereva are less welcoming of such mechanical contraptions. Qualicity is renowned for their quality mechanical work, though some question if Qualicity and Zombiah go too far in replicating living beings via mechanical means. Many clockwork and mechanical automatons work in the vast manufacturing centers while most of the population of Qualicity either maintain the mechanical constructs or perform other maintenance throughout the city.
 
@@ -70,7 +70,7 @@ Coriander is the daughter of King of Qualicity, and is the most famous practitio
 
 # The Temples of Ah
 
-![Temples of Ah](http://www.peppercarrot.com/0_sources/0ther/misc/low-res/2016-06-06_environment-shichimi_ep17_livestream_by-David-Revoy.jpg)
+![Temples of Ah](https://www.peppercarrot.com/0_sources/0ther/misc/low-res/2016-06-06_environment-shichimi_ep17_livestream_by-David-Revoy.jpg)
 
 The temples of Ah are located in "the land of the setting moons", where the three moons of Hereva enter "Pink Moon" before drifting off for the day. Ah fashioned their temples atop natural hyperboloid-like structures with long winding stair-cases to reach the platform. Water falls from the edges of these magnificent structures and pools beneath them in teal-colored waters. 
  
@@ -79,7 +79,7 @@ The land of the setting moons is also the final resting place for certain dragon
 
 # The School of Hippiah Magic
 
-![The School of Hippiah Magic](http://www.peppercarrot.com/data/wiki/medias/img/place_hippiah-school.jpg)
+![The School of Hippiah Magic](https://www.peppercarrot.com/data/wiki/medias/img/place_hippiah-school.jpg)
 
 The School of Hippiah is a modest building outside of the village of Squirrel's End. The school is a "U" shaped set of buildings, with one building set aside as the kitchen area (no doubt to prepare the tasty produce the school's students grow). The remaining buildings house classrooms where students learn the finer points of Hippiah magic. 
 

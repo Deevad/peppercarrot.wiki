@@ -7,4 +7,4 @@
 * [Time System](https://github.com/Deevad/peppercarrot/wiki/Time-system)
 * [Translation Dictionary](https://docs.google.com/spreadsheets/d/1zRqVAj8q1iHwOXQBplXp_DaoZyDgJ3uA0_st_iZEDGg/edit#gid=0)
 
-[official website](http://www.peppercarrot.com)
+[official website](https://www.peppercarrot.com)

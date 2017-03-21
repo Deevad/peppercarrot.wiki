@@ -1,6 +1,6 @@
 # Pepper
 
-![Pepper](http://www.peppercarrot.com/data/wiki/medias/img/chara_pepper.jpg)
+![Pepper](https://www.peppercarrot.com/data/wiki/medias/img/chara_pepper.jpg)
 
 * **Age**: 14
 * **Place**: Her house, in the forest of Squirrel's End (a little farmer's village).
@@ -30,7 +30,7 @@ Being a witch of Chaosah is not particularly lucrative, and several times Pepper
 
 # Carrot
 
-![Carrot](http://www.peppercarrot.com/data/wiki/medias/img/chara_carrot.jpg)
+![Carrot](https://www.peppercarrot.com/data/wiki/medias/img/chara_carrot.jpg)
 
 * **Age**: Unknown
 * **Magic**: Unknown
@@ -44,7 +44,7 @@ Carrot is a male orange striped tabby cat. He was alone around Squirrel's End lo
 
 # Saffron
 
-![Saffron](http://www.peppercarrot.com/data/wiki/medias/img/chara_saffron.jpg)
+![Saffron](https://www.peppercarrot.com/data/wiki/medias/img/chara_saffron.jpg)
 
 * **Age**: 14
 * **Magic**: Magmah
@@ -63,7 +63,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6, she 
 
 # Truffel
 
-![Truffel](http://www.peppercarrot.com/data/wiki/medias/img/chara_truffel.jpg)
+![Truffel](https://www.peppercarrot.com/data/wiki/medias/img/chara_truffel.jpg)
 
 * **Age**: Unknown
 * **Magic**: Unknown
@@ -75,7 +75,7 @@ Truffel is a female white angora cat. She lives with Saffron in Komona and trave
 
 # Shichimi
 
-![Schichimi](http://www.peppercarrot.com/data/wiki/medias/img/chara_shichimi.jpg)
+![Schichimi](https://www.peppercarrot.com/data/wiki/medias/img/chara_shichimi.jpg)
 
 * **Age**: 14
 * **Magic**: Ah
@@ -91,7 +91,7 @@ Truffel is a female white angora cat. She lives with Saffron in Komona and trave
 
 # Yuzu
 
-![Yuzu](http://www.peppercarrot.com/data/wiki/medias/img/chara_yuzu.jpg)
+![Yuzu](https://www.peppercarrot.com/data/wiki/medias/img/chara_yuzu.jpg)
 
 * **Age**: Unknown
 * **Magic**: Unknown
@@ -103,7 +103,7 @@ Yuzu is a two-tailed orange fox (kitsune) that travels beside Shichimi.
 
 # Coriander
 
-![Coriander](http://www.peppercarrot.com/data/wiki/medias/img/chara_coriander.jpg)
+![Coriander](https://www.peppercarrot.com/data/wiki/medias/img/chara_coriander.jpg)
 
 * **Age**: 14
 * **Magic**: Zombiah
@@ -118,7 +118,7 @@ Yuzu is a two-tailed orange fox (kitsune) that travels beside Shichimi.
 
 # Mango
 
-![Mango](http://www.peppercarrot.com/data/wiki/medias/img/chara_mango.jpg)
+![Mango](https://www.peppercarrot.com/data/wiki/medias/img/chara_mango.jpg)
 
 * **Age**: Unknown
 * **Magic**: Unknown
@@ -139,7 +139,7 @@ Mango is a black cockerel that is often seen with Coriander.
 
 # Thyme
 
-![Thyme](http://www.peppercarrot.com/data/wiki/medias/img/chara_thyme.jpg)
+![Thyme](https://www.peppercarrot.com/data/wiki/medias/img/chara_thyme.jpg)
 
 * **Age**: 116
 * **Magic**: **Chaosah**
@@ -155,7 +155,7 @@ Cumin is Thyme's apprentice, though Thyme feels more comfortable with Cayenne's 
 
 # Cayenne
 
-![Cayenne](http://www.peppercarrot.com/data/wiki/medias/img/chara_cayenne.jpg)
+![Cayenne](https://www.peppercarrot.com/data/wiki/medias/img/chara_cayenne.jpg)
 
 * **Age**: 56
 * **Magic**: **Chaosah**
@@ -170,7 +170,7 @@ Cayenne is the most visible and foreboding of the Chaosah witches. She commands 
 
 # Cumin
 
-![Cumin](http://www.peppercarrot.com/data/wiki/medias/img/chara_cumin.jpg)
+![Cumin](https://www.peppercarrot.com/data/wiki/medias/img/chara_cumin.jpg)
 
 * **Age**: 62
 * **Magic**: **Chaosah**
@@ -187,21 +187,21 @@ Cumin is only somewhat aware of her strained relationship with Thyme as her appr
 
 # Mayor of Komona
 
-![Mayot of Komona](http://www.peppercarrot.com/data/wiki/medias/img/chara_mayor.jpg)
+![Mayot of Komona](https://www.peppercarrot.com/data/wiki/medias/img/chara_mayor.jpg)
 * **Age**: 48
 * **Episode**: ep06
 * **Description**: Mayor Bramble, the current mayor of Komona, is the 70th mayor of Komona. His administration rose to prominence with his campaign promises to return Komona as the center of commerce and magical prowess to Komona. Part of this was to institute an annual potion contest to pick out the brightest and best magical talent throughout Hereva. Unfortunately, the results of the potion contest (ep06) caused great concern for the residents of Komona. Whether the potion contest will return (and whether Mayor Bramble will be re-elected) is still to be determined.
 
 # Prince Acren
 
-![Prince Acren](http://www.peppercarrot.com/data/wiki/medias/img/chara_acren.jpg)
+![Prince Acren](https://www.peppercarrot.com/data/wiki/medias/img/chara_acren.jpg)
 
 * **Age**: 14
 * **Episode**: ep11 (not him, but his appearance)
 * **Description**: Prince, and as-yet-uncrowned king of Acren. Orphaned after the death of his parents, The King and Queen of Acren (ep11).
 
 # The Sage
-![The Sage](http://www.peppercarrot.com/data/wiki/medias/img/chara_sage.jpg)
+![The Sage](https://www.peppercarrot.com/data/wiki/medias/img/chara_sage.jpg)
 * **Age**: Unknown
 * **Episode**: ep16
 * **Description**: The Sage is the great and wise teacher of Hereva. Located in the hot springs of Hereva, The Sage dispenses wisdom to those who seek it. He sits in the hot springs, and speaks his wisdom to anyone who will hear. Those who understand the message of The Sage (and have the ability to stay in the water long enough without pruning), can truly say they have received his wisdom. Many who made the trek to see The Sage report the only wisdom they received was sounds of contentment and a promise that he will teach them when he gets out of the bath. Few have seen The Sage outside of his bath, and fewer still speak openly of his wisdom. As a result, The Sage spends most of his time alone in the bath sighing with contentment; his wisdom unheard and unheeded.

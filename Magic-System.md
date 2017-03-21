@@ -2,8 +2,8 @@ In Hereva (the world of Pepper&Carrot), the magic system is not a classic witchc
 
 Hereva's magic-system, or **"Chaos & Evolutions"** has evolved into six magic schools. They are represented on the Impossible Triangle diagram.
 
-![Chaos&Evolutions](http://www.peppercarrot.com/0_sources/0ther/artworks/low-res/2015-06-08_magic-system-of-hereva_by-David-Revoy.jpg)
-The "Chaos & Evolutions" impossible triangle [full resolution here](http://www.peppercarrot.com/0_sources/0ther/artworks/hi-res/2015-06-08_magic-system-of-hereva_by-David-Revoy.jpg)
+![Chaos&Evolutions](https://www.peppercarrot.com/0_sources/0ther/artworks/low-res/2015-06-08_magic-system-of-hereva_by-David-Revoy.jpg)
+The "Chaos & Evolutions" impossible triangle [full resolution here](https://www.peppercarrot.com/0_sources/0ther/artworks/hi-res/2015-06-08_magic-system-of-hereva_by-David-Revoy.jpg)
 
 ## Reading the "Chaos & Evolutions" impossible triangle :
 
