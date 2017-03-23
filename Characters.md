@@ -113,7 +113,7 @@ Yuzu is a two-tailed orange fox (kitsune) that travels beside Shichimi.
 * **Theme**: Industry, voodoo, necromancy (reanimation of non-living beings), robotics, maker.
 * **Family**: Princess of Qualicity. Spoiled heavily by her father, the king.
 * **Motivation**: Inventing a new kind of magic based on logical and physical law, allowing all people to use magic, not just witches.
-* **Episode**: ep06, ep09, ep13
+* **Episode**: ep06, ep09, ep13, ep21
 * **Known potion/Spell**: Potion of Zombification (ep06)
 
 # Mango
@@ -127,6 +127,50 @@ Yuzu is a two-tailed orange fox (kitsune) that travels beside Shichimi.
 * **Motivations**: Secretly desires to rule the world, but as of yet has not made concrete plans on how to achieve this.
 
 Mango is a black cockerel that is often seen with Coriander. 
+
+# Spirulina
+
+![Spirulina](https://www.peppercarrot.com/data/wiki/medias/img/chara_spirulina.jpg)
+
+* **Age**: 14
+* **Magic**: Aquah
+* **Place**: Unknown
+* **Familiar**: Durian, a male betta fish.
+* **Hobby**: Unknown
+* **Theme**: Mysterious practitioner of Aquak
+* **Family**: Unknown
+* **Motivation**: Unknown
+* **Episode**: ep21
+* **Known potion/Spell**: Forceful ejection from water (ep21)
+
+# Durian
+
+![Durian](https://www.peppercarrot.com/data/wiki/medias/img/chara_durian.jpg)
+
+* **Age**: Unknown
+* **Magic**: Unknown
+* **Place**: Aquah, next to Spirulina
+* **Hobby**: Unknown
+* **Motivations**: Unknown
+
+Durian is a red male betta spelendens fish.
+
+# Camomile
+
+![Camomile](https://www.peppercarrot.com/data/wiki/medias/img/chara_camomile.jpg)
+
+* **Age**: 14
+* **Magic**: Hippiah
+* **Place**: Squirrel's End
+* **Familiar**: Unknown
+* **Hobby**: Unknown
+* **Theme**: Practitioner of Hippiah magic. Growth. Nurturing.
+* **Family**: Unknown
+* **Motivation**: Unknown
+* **Episode**: ep18, ep21
+* **Known potion/Spell**: Growth spell (ep18)
+
+Camomile is one of the witches from Pepper's class at the "School of Hippiah Witchcraft". She is gifted in her practice of Hippiah magic. She is human with raccoon ears and tail. Early-on she was teased for her strange appearance, but her skills with Hippiah magic endeared her to her teachers and classmates. Camomile is driven to be the best Hippiah witch ever, and her formidable talents and innate magical abilities make her an exceptional Hippiah witch.
 
 # Fairies
 
