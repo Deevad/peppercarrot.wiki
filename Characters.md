@@ -143,6 +143,8 @@ Mango is a black cockerel that is often seen with Coriander.
 * **Episode**: ep21
 * **Known potion/Spell**: Forceful ejection from water (ep21)
 
+Spirulina is the mysterious witch-representative of Aquah. She appears at the second magic contest, much to the surprise of Pepper and the audience. Few have seen the members of Aquah since the great war, so little is known about what drove Aquah to send Spirulina to this contest, or what Spirulina wants to gain by participating.
+
 # Durian
 
 ![Durian](https://www.peppercarrot.com/data/wiki/medias/img/chara_durian.jpg)
