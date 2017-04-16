@@ -54,7 +54,7 @@ Carrot is a male orange striped tabby cat. He was alone around Squirrel's End lo
 * **Theme**: Urban, metal, gems, forge, glass, mirrors, shining, rocks, caves.
 * **Family**: Orphaned, educated in the Komona orphanage.
 * **Motivations**: Being the best witch and restoring the prestige of her magic school, 'Magmah'.
-* **Episode**: ep01, ep03, ep06, ep09, ep16
+* **Episode**: ep01, ep03, ep06, ep09, ep16, ep21
 * **Known potion/Spell**: Potion of Poshness (ep06)
 
 **History**:
@@ -86,7 +86,7 @@ Truffel is a female white angora cat. She lives with Saffron in Komona and trave
 * **Motivations**: To live a quiet life and die in peace, guided by the unknowable winds.
 * **Family**: Selected by Ah.
 * **Clothing**: Shichimi wears a hair-piece fashioned from the bone of one of the dragons near the temples of Ah. What it signifies and how she obtained it is known only to her. Her garments are a simple robe and wrap, similar to a kimono.
-* **Episode**: ep06, ep09, ep13, ep17
+* **Episode**: ep06, ep09, ep13, ep17, ep21
 * **Known potion/Spell**: Potion of Giant Monster (ep06)
 
 # Yuzu
