@@ -197,7 +197,7 @@ Camomile is one of the witches from Pepper's class at the "School of Hippiah Wit
 
 Thyme is the current wise leader of the Chaosah Witches. She rules the remaining witches with her iron fist (even though it is somewhat arthritic). She tends to be calculating and sneaky and has been known to sneak off to a cave to look at "The Web". Her mind is sharp and she is always calculating for the best way to bring the defeated Chaosah back to their rightful and feared prominence over the other Herevan magical schools.
 
-Cumin is Thyme's apprentice, though Thyme feels more comfortable with Cayenne's council. Thyme frequently bosses Cumin around, sending her on errands and other quests with little regard for Cumin's safety or well-being. If she had her way, she would make Cayenne her apprentice, but is unable to perform the unbinding and re-binding ritual required (as it requires another Chaosah witch to oversee the process; one that is not directly affected by the unbinding and re-binding). 
+Cumin is Thyme's apprentice, though Thyme feels more comfortable with Cayenne's council. Thyme frequently bosses Cumin around and sends her on silly errands and dangerous quests with little regard for Cumin's well-being. Some Chaosah witches wondered that if Thyme had her way she would make Cayenne her apprentice. They postulated these missions were an attempt to terminate Cumin's apprenticeship, since apprenticeships are for life.
 
 # Cayenne
 
