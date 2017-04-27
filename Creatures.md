@@ -80,10 +80,19 @@
 * **Descriptions**: A very big fish which can eat small islands and all kinds of sea creatures.
 * **Episode**: ep10
 
+
+# Spider-Admin
+
+* **Type**: Spiders.
+* **Place**: In caverns located in forests of Hereva.
+* **Descriptions**: Big spiders which manage a crystal ball network.
+* **Episode**: ep15
+
+
 # Phanda
 * **Type**: Combination of Elephant and Badger
 * **Place**: Forests of Hereva (exact location unknown)
-* **Description**: The Phanda is a large, furry creature with the face and trunk of an elephant and the body of a badger. It has horns along its back and is considered quite dangerous, especially to unwary travelers in the jungles and forests of Hereva.
+* **Descriptions**: The Phanda is a large, furry creature with the face and trunk of an elephant and the body of a badger. It has horns along its back and is considered quite dangerous, especially to unwary travelers in the jungles and forests of Hereva.
 * **Episode**: ep17
 
 # Demons of Chaosah
