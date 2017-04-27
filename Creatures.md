@@ -1,8 +1,8 @@
 # Argiope
 
 * **Type**: Spiders.
-* **Place**: Haunted jungle, near coffee beans tree.
-* **Descriptions**: Yellow spiders with spiral on the body. Hunt in group.
+* **Place**: Haunted jungle, usually near coffee bean trees.
+* **Description**: Yellow spiders with spiral on the body. Hunt in group.
 * **Episode**: ep03
 
 
@@ -10,7 +10,7 @@
 
 * **Type**: Magical birds.
 * **Place**: Valley of volcanos
-* **Descriptions**: Large birds with long feather on the top of the head. They are made of magma and fire, they shine. Females can have around three eggs, and look like the male.
+* **Description**: Large birds with long feather on the top of the head. They are made of magma and fire. They shine with a fiery brilliance. Females can have around three eggs per year. Only the carefully trained eye can tell the difference between the male and the female phoenix (and only at an uncomfortable range).
 * **Episode**: ep03
 
 
@@ -18,7 +18,7 @@
 
 * **Type**: Dragon, female.
 * **Place**: Sky over Squirrel's End forest
-* **Descriptions**: Very large dragon looking like a cow, chews trees all day long.
+* **Description**: Very large dragon looking like a cow. It spends most of the day chewing trees and calmly gliding over Hereva.
 * **Episode**: ep03
 
 
@@ -26,7 +26,7 @@
 
 * **Type**: Owl, female.
 * **Place**: Squirrel's End forest
-* **Descriptions**: A lazy owl able to practice fishing to hunt mice with a piece of cheese.
+* **Description**: A lazy owl able to practice fishing to hunt mice with a piece of cheese.
 * **Episode**: ep04
 
 
@@ -34,7 +34,7 @@
 
 * **Type**: ants, neutral.
 * **Place**: Squirrel's End, around the house of Pepper
-* **Descriptions**: A group of genius ants, affected by Pepper's Potion of Genius that she assumed had failed (ep4). Their progression drew Pepper's attention when they launched their first space-borne mission in her garden (ep19).
+* **Description**: A group of genius ants, affected by Pepper's Potion of Genius that she assumed had failed (ep4). Their progression drew Pepper's attention when they launched their first space-borne mission in her garden (ep19).
 * **Episode**: ep04
 
 
@@ -42,42 +42,42 @@
 
 * **Type**: Dragon, male.
 * **Place**: around Komona city, in the sky
-* **Descriptions**: A small dragon duck/drake looking for love.
+* **Description**: A small dragon duck/drake looking for love.
 * **Episode**: ep06
 
 
 # Oversized-posh-zombie-canary
 
 * **Type**: Canary, female.
-* **Descriptions**: A big monster, result of too many potions on a dead canary after the potion challenge.
+* **Description**: A big monster, result of too many potions on a dead canary after the potion challenge.
 * **Episode**: ep06
 
 
 # Old-Sylvan
 * **Type**: Magical tree, male.
 * **Place**: Squirrel's End.
-* **Descriptions**: Being a part of Pepper's security system, Old-Sylvan captures intruders with his lianas. A little squirrel lives in his mouth.
+* **Description**: Being a part of Pepper's security system, Old-Sylvan captures intruders with his lianas. A little squirrel lives in his mouth.
 * **Episode**: ep09
 
 
 # Theorem-the-Golem
 * **Type**: Golem, male.
 * **Place**: Moutain behind Squirrel's End.
-* **Descriptions**: Part of Pepper's security system, he lives with pigeons.
+* **Description**: Part of Pepper's security system, he lives with pigeons.
 * **Episode**: ep09
 
 
 # Dragonmoose
 * **Type**: Dragon, male.
 * **Place**: Clouds, on the top of moutains behind Squirrel's End.
-* **Descriptions**: A big, hairy dragon with a friendly moose head. Females can have three colored eggs (from pastel blue to yellow).
+* **Description**: A big, hairy dragon with a friendly moose head. Females can have three colored eggs (from pastel blue to yellow).
 * **Episode**: ep09
 
 
 # Bigfish
 * **Type**: Fish, male.
 * **Place**: Sea side.
-* **Descriptions**: A very big fish which can eat small islands and all kinds of sea creatures.
+* **Description**: A very big fish which can eat small islands and all kinds of sea creatures.
 * **Episode**: ep10
 
 
@@ -85,14 +85,14 @@
 
 * **Type**: Spiders.
 * **Place**: In caverns located in forests of Hereva.
-* **Descriptions**: Big spiders which manage a crystal ball network.
+* **Description**: Big spiders which manage a crystal ball network.
 * **Episode**: ep15
 
 
 # Phanda
 * **Type**: Combination of Elephant and Badger
 * **Place**: Forests of Hereva (exact location unknown)
-* **Descriptions**: The Phanda is a large, furry creature with the face and trunk of an elephant and the body of a badger. It has horns along its back and is considered quite dangerous, especially to unwary travelers in the jungles and forests of Hereva.
+* **Description**: The Phanda is a large, furry creature with the face and trunk of an elephant and the body of a badger. It has horns along its back and is considered quite dangerous, especially to unwary travelers in the jungles and forests of Hereva.
 * **Episode**: ep17
 
 # Demons of Chaosah
@@ -101,7 +101,7 @@
 
 * **Type**: Demon of Chaosah, male.
 * **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
-* **Descriptions**: A mid-sized, green-haired demon with horns and claws. He likes cupcakes.
+* **Description**: A mid-sized, green-haired demon with horns and claws. He likes cupcakes.
 * **Episode**: ep08
 
 
@@ -109,7 +109,7 @@
 
 * **Type**: Demon of Chaosah, male.
 * **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
-* **Descriptions**: A mid-sized, red-haired demon with four eyes and big muscles. He leads the mid-sized demons and has a trident weapon in hand.
+* **Description**: A mid-sized, red-haired demon with four eyes and big muscles. He leads the mid-sized demons and has a trident weapon in hand.
 * **Episode**: ep08
 
 
@@ -117,7 +117,7 @@
 
 * **Type**: Demon of Chaosah, female.
 * **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
-* **Descriptions**: A mid-sized, purple spider demon. She likes tea.
+* **Description**: A mid-sized, purple spider demon. She likes tea.
 * **Episode**: ep08
 
 
