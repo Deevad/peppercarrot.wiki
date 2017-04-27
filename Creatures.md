@@ -1,6 +1,6 @@
 # Argiope
 
-![Argiope](data/wiki/medias/img/creatures_argiope.png)
+![Argiope](data/wiki/medias/img/creatures_argiope.jpg)
 * **Type**: Spiders.
 * **Place**: Haunted jungle, usually near coffee bean trees.
 * **Description**: Yellow spiders with spiral on the body. Hunt in group.
