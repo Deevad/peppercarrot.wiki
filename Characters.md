@@ -137,7 +137,7 @@ Mango is a black cockerel that is often seen with Coriander.
 * **Place**: Unknown
 * **Familiar**: Durian, a male betta fish.
 * **Hobby**: Unknown
-* **Theme**: Mysterious practitioner of Aquak
+* **Theme**: Mysterious practitioner of Aquah
 * **Family**: Unknown
 * **Motivation**: Unknown
 * **Episode**: ep21, ep22
