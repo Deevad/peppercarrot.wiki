@@ -40,7 +40,7 @@
 * **Type**: ants, neutral.
 * **Place**: Squirrel's End, around the house of Pepper
 * **Description**: A group of genius ants, affected by Pepper's Potion of Genius that she assumed had failed (ep4). Their progression drew Pepper's attention when they launched their first space-borne mission in her garden (ep19).
-* **Episode**: ep04
+* **Episode**: ep04, ep19
 
 
 # Dragon-Drake
