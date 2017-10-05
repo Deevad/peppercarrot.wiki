@@ -9,6 +9,7 @@
 
 # Phoenix
 
+![Phoenix](https://www.peppercarrot.com/data/wiki/medias/img/creature_phoenix.jpg)
 * **Type**: Magical birds.
 * **Place**: Valley of volcanos
 * **Description**: Large birds with long feather on the top of the head. They are made of magma and fire. They shine with a fiery brilliance. Females can have around three eggs per year. Only the carefully trained eye can tell the difference between the male and the female phoenix (and only at an uncomfortable range).
@@ -17,6 +18,7 @@
 
 # DragonCow
 
+![DragonCow](https://www.peppercarrot.com/data/wiki/medias/img/creature_dragoncow.jpg)
 * **Type**: Dragon, female.
 * **Place**: Sky over Squirrel's End forest
 * **Description**: Very large dragon looking like a cow. It spends most of the day chewing trees and calmly gliding over Hereva.
@@ -25,6 +27,7 @@
 
 # Fisher Owl
 
+![Fisher Owl](https://www.peppercarrot.com/data/wiki/medias/img/creature_fisher-owl.jpg)
 * **Type**: Owl, female.
 * **Place**: Squirrel's End forest
 * **Description**: A lazy owl able to practice fishing to hunt mice with a piece of cheese.
@@ -33,6 +36,7 @@
 
 # Savant-Ant
 
+![Savant-Ant](https://www.peppercarrot.com/data/wiki/medias/img/creature_savant-ant.jpg)
 * **Type**: ants, neutral.
 * **Place**: Squirrel's End, around the house of Pepper
 * **Description**: A group of genius ants, affected by Pepper's Potion of Genius that she assumed had failed (ep4). Their progression drew Pepper's attention when they launched their first space-borne mission in her garden (ep19).
@@ -41,6 +45,7 @@
 
 # Dragon-drake
 
+![Dragon-drake](https://www.peppercarrot.com/data/wiki/medias/img/creature_dragon-drake.jpg)
 * **Type**: Dragon, male.
 * **Place**: around Komona city, in the sky
 * **Description**: A small dragon duck/drake looking for love.
@@ -49,12 +54,15 @@
 
 # Oversized-posh-zombie-canary
 
+![Oversized-posh-zombie-canary](https://www.peppercarrot.com/data/wiki/medias/img/creature_oversized-posh-zombie-canary.jpg)
 * **Type**: Canary, female.
 * **Description**: A big monster, result of too many potions on a dead canary after the potion challenge.
 * **Episode**: ep06
 
 
 # Old-Sylvan
+
+![Old-Sylvan](https://www.peppercarrot.com/data/wiki/medias/img/creature_old-sylvan.jpg)
 * **Type**: Magical tree, male.
 * **Place**: Squirrel's End.
 * **Description**: Being a part of Pepper's security system, Old-Sylvan captures intruders with his lianas. A little squirrel lives in his mouth.
@@ -62,6 +70,8 @@
 
 
 # Theorem-the-Golem
+
+![Theorem-the-Golem](https://www.peppercarrot.com/data/wiki/medias/img/creature_theorem-the-golem.jpg)
 * **Type**: Golem, male.
 * **Place**: Moutain behind Squirrel's End.
 * **Description**: Part of Pepper's security system, he lives with pigeons.
@@ -69,6 +79,8 @@
 
 
 # Dragonmoose
+
+![Dragonmoose](https://www.peppercarrot.com/data/wiki/medias/img/creature_dragonmoose.jpg)
 * **Type**: Dragon, male.
 * **Place**: Clouds, on the top of moutains behind Squirrel's End.
 * **Description**: A big, hairy dragon with a friendly moose head. Females can have three colored eggs (from pastel blue to yellow).
@@ -76,6 +88,8 @@
 
 
 # Bigfish
+
+![Bigfish](https://www.peppercarrot.com/data/wiki/medias/img/creature_bigfish.jpg)
 * **Type**: Fish, male.
 * **Place**: Sea side.
 * **Description**: A very big fish which can eat small islands and all kinds of sea creatures.
@@ -84,6 +98,7 @@
 
 # Spider-Admin
 
+![Spider-Admin](https://www.peppercarrot.com/data/wiki/medias/img/creature_spider-admin.jpg)
 * **Type**: Spiders.
 * **Place**: In caverns located in forests of Hereva.
 * **Description**: Big spiders which manage a crystal ball network.
@@ -91,6 +106,8 @@
 
 
 # Phanda
+
+![Phanda](https://www.peppercarrot.com/data/wiki/medias/img/creature_phanda.jpg)
 * **Type**: Combination of Elephant and Badger
 * **Place**: Forests of Hereva (exact location unknown)
 * **Description**: The Phanda is a large, furry creature with the face and trunk of an elephant and the body of a badger. It has horns along its back and is considered quite dangerous, especially to unwary travelers in the jungles and forests of Hereva.
@@ -100,6 +117,7 @@
 
 ## Hornük
 
+![Hornük](https://www.peppercarrot.com/data/wiki/medias/img/creature_hornuk.jpg)
 * **Type**: Demon of Chaosah, male.
 * **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
 * **Description**: A mid-sized, green-haired demon with horns and claws. He likes cupcakes.
@@ -108,6 +126,7 @@
 
 ## Eyeük
 
+![Eyeük](https://www.peppercarrot.com/data/wiki/medias/img/creature_eyeuk.jpg)
 * **Type**: Demon of Chaosah, male.
 * **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
 * **Description**: A mid-sized, red-haired demon with four eyes and big muscles. He leads the mid-sized demons and has a trident weapon in hand.
@@ -116,6 +135,7 @@
 
 ## Spidük
 
+![Spidük](https://www.peppercarrot.com/data/wiki/medias/img/creature_spiduk.jpg)
 * **Type**: Demon of Chaosah, female.
 * **Place**: Dimension Chaosah, can be summoned for a short time to Hereva's main reality.
 * **Description**: A mid-sized, purple spider demon. She likes tea.
@@ -136,24 +156,32 @@ Near the end of a dragon's life, it will head toward the three setting moons, ne
 The Dragons of Hereva have lived in the land of Hereva long before human recollection. It wasn't until The Great Tree of Komona that the dragons took notice of the humans in Hereva. Whether that was because the humans didn't arrive until The Great Tree of Komona appeared is something the Komonan scholars wrestle to resolve. Many conversations with the dragons prove inconsistent at best and obfuscated at worst. One theory is that the dragons simply did not pay any attention to the humans until they wielded magic, much in the same way that humans don't pay attention to the ants until they start building superstructures in their back yard. Another theory is the dragons purposefully obfuscate human history, answering in riddles and conflicting details in the hopes of keeping humans away from some hidden lore.
 
 ## Red Dragon (Fire Dragon)
+
+![Red Dragon](https://www.peppercarrot.com/data/wiki/medias/img/creature_red-dragon.jpg)
 * **Type**: Dragon
 * **Place**: Caves
 * **Description**: A scaly, horned dragon with three horns on either side of its head and two horns on top. They have a crest near the back of their head with additional horns protruding. They are winged creatures and protect their lairs with fiery breath.
 * **Episode**: ep14
 
 ## Air Dragon
+
+![Air Dragon](https://www.peppercarrot.com/data/wiki/medias/img/creature_air-dragon.jpg)
 * **Type**: Dragon
 * **Place**: Flying above Hereva
 * **Description**: Air Dragons have webbing on the sides of their long, aerodynamic heads. They are green in color, and are seen briefly in episode 14.
 * **Episode**: ep14
 
 ## Swamp Dragon
+
+![Swamp Dragon](https://www.peppercarrot.com/data/wiki/medias/img/creature_swamp-dragon.jpg)
 * **Type**: Dragon
 * **Place**: In the Swamps of Hereva
 * **Description**: Swamp Dragons are muddy creatures in the swamps of Hereva. They are normally docile creatures, but can project a forceful spray of mud at oncoming attackers.
 * **Episode**: ep14
 
 ## Lightning Dragon
+
+![Lightning Dragon](https://www.peppercarrot.com/data/wiki/medias/img/creature_lightning-dragon.jpg)
 * **Type**: Dragon
 * **Place**: In the Mountains of Hereva
 * **Description**: Lightning Dragons are elemental creatures made of pure energy. They are usually seen in their fearsome dragon form. They tend to be more curious than aggressive and take great pleasure in their occasional visitors.
