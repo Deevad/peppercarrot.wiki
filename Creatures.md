@@ -43,18 +43,18 @@
 * **Episode**: ep04
 
 
-# Dragon-drake
+# Dragon-Drake
 
-![Dragon-drake](https://www.peppercarrot.com/data/wiki/medias/img/creature_dragon-drake.jpg)
+![Dragon-Drake](https://www.peppercarrot.com/data/wiki/medias/img/creature_dragon-drake.jpg)
 * **Type**: Dragon, male.
-* **Place**: around Komona city, in the sky
+* **Place**: Around Komona city, in the sky
 * **Description**: A small dragon duck/drake looking for love.
 * **Episode**: ep06
 
 
-# Oversized-posh-zombie-canary
+# Oversized-Posh-Zombie-Canary
 
-![Oversized-posh-zombie-canary](https://www.peppercarrot.com/data/wiki/medias/img/creature_oversized-posh-zombie-canary.jpg)
+![Oversized-Posh-Zombie-Canary](https://www.peppercarrot.com/data/wiki/medias/img/creature_oversized-posh-zombie-canary.jpg)
 * **Type**: Canary, female.
 * **Description**: A big monster, result of too many potions on a dead canary after the potion challenge.
 * **Episode**: ep06
@@ -152,7 +152,7 @@ There is a type of dragon known as the Petite Dragon that has been known to be a
 
 Near the end of a dragon's life, it will head toward the three setting moons, near the temples of Ah. There it will spend the rest of it's days in quiet rest and contemplation. The members of Ah are respectful and do not disturb any of the dragons in the area unless the dragon initiates conversation. To disturb a dragon in these final days is considered anathema, and carries stiff punishments.
 
-## Dragons and Hereva's pre-history
+## Dragons and Hereva's Pre-History
 The Dragons of Hereva have lived in the land of Hereva long before human recollection. It wasn't until The Great Tree of Komona that the dragons took notice of the humans in Hereva. Whether that was because the humans didn't arrive until The Great Tree of Komona appeared is something the Komonan scholars wrestle to resolve. Many conversations with the dragons prove inconsistent at best and obfuscated at worst. One theory is that the dragons simply did not pay any attention to the humans until they wielded magic, much in the same way that humans don't pay attention to the ants until they start building superstructures in their back yard. Another theory is the dragons purposefully obfuscate human history, answering in riddles and conflicting details in the hopes of keeping humans away from some hidden lore.
 
 ## Red Dragon (Fire Dragon)
